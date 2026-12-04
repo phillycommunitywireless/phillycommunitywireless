@@ -33,7 +33,7 @@ segments:
     - template: call-to-action-photo-right
       class: bg-pcw
       title: "¿Por qué apoyar a PCW?"
-      text: "Nuestra red inalámbrica de bajo costo conecta a miles de usuarios a Internet. **Solo $100** cubren el costo de un dispositivo nuevo para nuestra red, y pueden ahorrarles a varios hogares cientos de dólares al año."
+      text: "Nuestra red inalámbrica de bajo costo conecta a miles de usuarios a Internet. **Solo $100** cubren el costo de un dispositivo nuevo para nuestra red, y pueden ahorrarles a varios hogares cientos de dólares al año. Philly Community Wireless es un proyecto caritativo sin fines de lucro de Movement Alliance Project, una organización benéfica pública 501(c)(3) (EIN 26-0307123). Las donaciones son deducibles de impuestos en la medida en que lo permita la ley."
       text_class: bg-light-gray pa4 mv3 ba bw1 b--pcw-dark-blue
       photo: "/images/web updates/View_HACE_Equipment.jpg"
       photo_alt_text: "Un dispositivo de punto de acceso blanco y rectangular que apunta hacia abajo, desde lo alto, hacia varias cuadras de casas en hilera."
@@ -58,6 +58,8 @@ segments:
 
 
 Creemos que el acceso a Internet es un derecho humano.
+
+{{< button-custom href="https://www.every.org/philly-community-wireless" text="Dona">}}
 
 Desde 2020, nuestro trabajo ha demostrado que, cuando los miembros de la comunidad se unen para construir, ampliar y aprovechar redes inalámbricas de Internet compartidas, decenas de miles de personas pueden acceder a Internet en espacios privados y públicos.
 

@@ -22,6 +22,10 @@ Para ver una lista resumida de los recursos digitales disponibles, [haz clic aqu
 
 Para obtener más información sobre nuestro socio PhillyWisper, consulta sus [preguntas frecuentes](https://phillywisper.net/faq/).
 
+### ¿Philly Community Wireless es una organización sin fines de lucro? ¿Las donaciones son deducibles de impuestos?
+
+Philly Community Wireless es un proyecto caritativo sin fines de lucro de Movement Alliance Project, una organización benéfica pública 501(c)(3) (EIN 26-0307123). Las donaciones son deducibles de impuestos en la medida en que lo permita la ley. Puedes donar en nuestra [página de apoyo](/es/support/).
+
 ### ¿Qué áreas del barrio de Norris Square Park tienen wifi actualmente?
 
 La red wifi pública y gratuita debería estar disponible en la mayor parte de Norris Square Park y las calles de los alrededores, en un área de aproximadamente media milla cuadrada. Para obtener novedades sobre próximas instalaciones y ampliaciones del servicio, consulta [nuestro mapa](https://map.phillycommunitywireless.org/) o [suscríbete a nuestro boletín](https://phillycommunitywireless.us5.list-manage.com/subscribe?u=7a97e4278a5833f5505a85940&id=6af414f631).
