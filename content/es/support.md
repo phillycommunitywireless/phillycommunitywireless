@@ -1,6 +1,7 @@
 ---
 date: 2025-11-20
 title: "Apoya a PCW"
+description: "Dona a Philly Community Wireless, un proyecto sin fines de lucro que construye Wi-Fi gratuito y controlado por la comunidad en el norte de Filadelfia. Las donaciones son deducibles de impuestos en la medida en que lo permita la ley."
 # header_photo: "/images/wifisign.jpg"
 header_photo: "/images/web updates/clearfield-panorama.jpg"
 header_alt: "Una amplia foto panorámica con 4 voluntarios de PCW en un techo construyendo una estructura base, con casas, una escuela y una iglesia a la vista."

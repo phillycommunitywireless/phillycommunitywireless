@@ -157,7 +157,7 @@ languages:
       navName: Menu
       # Fallback meta description for pages without their own `description`
       # front matter (e.g. the homepage).
-      description: "Philly Community Wireless builds free, community-controlled Wi-Fi in North Philadelphia. Get connected, volunteer, or support internet access for all."
+      description: "Philly Community Wireless is a nonprofit project building free, community-controlled Wi-Fi in North Philadelphia. Get connected, volunteer, or support internet access for all."
       featured_text:
         header: "/images/WebLogo_Standard.svg"
         subtitle: Building community-controlled networks in Philadelphia
@@ -308,7 +308,7 @@ languages:
           weight: "7"
     weight: 2
     params:
-      description: "Philly Community Wireless construye Wi-Fi gratuito y controlado por la comunidad en el norte de Filadelfia. Conéctate, hazte voluntario o apoya el acceso a Internet para todos."
+      description: "Philly Community Wireless es un proyecto sin fines de lucro que construye Wi-Fi gratuito y controlado por la comunidad en el norte de Filadelfia. Conéctate, hazte voluntario o apoya el acceso a Internet para todos."
       navName: Menú
       banner:
         text: "¡Estamos contratando!"
