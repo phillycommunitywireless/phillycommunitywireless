@@ -61,7 +61,7 @@ Puede configurar su navegador o dispositivo para que rechace todas las cookies o
 
 ***Análisis en línea***
 
-También utilizamos varios tipos de análisis en línea en nuestro sitio web. Estos servicios de análisis en línea utilizan cookies u otras tecnologías de rastreo para ayudarnos a analizar como los usuarios interactúan con el sitio web y lo utilizan, compilar informes sobre las actividades relacionadas y proporcionar otros servicios relacionados con la actividad y el uso del sitio web y de las aplicaciones. Las tecnologías que utilizan estos servicios de análisis pueden recopilar información como su dirección IP, la hora de su visita, si usted es un visitante recurrente y cualquier sitio web o aplicación de la que provenga la visita.
+También utilizamos varios tipos de análisis en línea en nuestro sitio web. Estos servicios de análisis en línea utilizan cookies u otras tecnologías de rastreo para ayudarnos a analizar cómo los usuarios interactúan con el sitio web y lo utilizan, compilar informes sobre las actividades relacionadas y proporcionar otros servicios relacionados con la actividad y el uso del sitio web y de las aplicaciones. Las tecnologías que utilizan estos servicios de análisis pueden recopilar información como su dirección IP, la hora de su visita, si usted es un visitante recurrente y cualquier sitio web o aplicación de la que provenga la visita.
 
 ***Interacciones fuera de línea y otras fuentes***
 
@@ -69,7 +69,7 @@ También podemos recopilar información personal de otras fuentes, como nuestros
 
 ***Encuestas***
 
-De vez en cuando, y sujeto a su consentimiento cuando así lo exija la legislación local aplicable, es posible que le ofrezcamos la oportunidad de participar en encuestas, algunas de las cuales podrían estar patrocinadas o realizadas por un tercero. La participación en estas encuestas es completamente voluntaria. Si decide participar, le pediremos cierta información personal. Si hay un patrocinador externo involucrado en la encuesta, es posible que le proporcionemos cierta información personal. Por favor, asegúrese de revisar la política de privacidad del patrocinador y tenga en cuenta que cualquier encuesta que le ofrezcamos puede regirse por reglas y términos y condiciones específicos que son independientes de este Aviso de Privacidad y se suman a él. Al participar en cualquiera de estas encuestas, quedará sujeto a dichas reglas, lo que incluye, entre otras cosas, recibir correos electrónicos con comunicaciones sobre encuestas o promociones.
+De vez en cuando, y sujeto a su consentimiento cuando así lo exija la legislación local aplicable, es posible que le ofrezcamos la oportunidad de participar en encuestas, algunas de las cuales podrían estar patrocinadas o realizadas por un tercero. La participación en estas encuestas es completamente voluntaria. Si decide participar, le pediremos cierta información personal. Si hay un patrocinador externo involucrado en la encuesta, es posible que le proporcionemos cierta información personal al patrocinador. Por favor, asegúrese de revisar la política de privacidad del patrocinador y tenga en cuenta que cualquier encuesta que le ofrezcamos puede regirse por reglas y términos y condiciones específicos que son independientes de este Aviso de Privacidad y se suman a él. Al participar en cualquiera de estas encuestas, quedará sujeto a dichas reglas, lo que incluye, entre otras cosas, recibir correos electrónicos con comunicaciones sobre encuestas o promociones.
 
 ## 3.  CÓMO UTILIZAMOS LA INFORMACIÓN PERSONAL {#j94hd7}
 
@@ -137,11 +137,11 @@ Es posible que tenga la oportunidad de recibir ciertas comunicaciones de nuestra
 
 Si desea minimizar la información que recopilan las cookies o las balizas web, puede ajustar la configuración de su dispositivo o navegador. También puede configurar su dispositivo o navegador para que rechace automáticamente cualquier cookie. También es posible que pueda instalar plug-ins y complementos que cumplan funciones similares. Sin embargo, tenga en cuenta que es posible que algunos Servicios no funcionen correctamente si rechaza las cookies.
 
-***No restrear / Do Not Track***
+***No rastrear / Do Not Track***
 
 Algunos dispositivos y navegadores admiten la función "No rastrear" ("Do Not Track" o DNT), una preferencia de privacidad que usted puede configurar en ciertos navegadores y que tiene como objetivo indicar a los sitios web y servicios que no desea que se realice un seguimiento de su actividad en los distintos sitios web o servicios en línea que visita.
 
-Tenga en cuenta que no podemos controlar cómo responden a las señales de "Do Not Track" los sitios web o servicios en línea de terceros que usted visita a través de nuestro sitio web. Consulte las políticas de privacidad de esos terceros para obtener información sobre sus prácticas de privacidad. Actualmente, nuestros Servicios no cambian su forma de funcionar al detectar una señal No restare ([Do Not Track](https://www.consumer.ftc.gov/articles/0042-online-tracking)) u otra señal similar.
+Tenga en cuenta que no podemos controlar cómo responden a las señales de "Do Not Track" los sitios web o servicios en línea de terceros que usted visita a través de nuestro sitio web. Consulte las políticas de privacidad de esos terceros para obtener información sobre sus prácticas de privacidad. Actualmente, nuestros Servicios no cambian su forma de funcionar al detectar una señal No rastrear ([Do Not Track](https://www.consumer.ftc.gov/articles/0042-online-tracking)) u otra señal similar.
 
 ## 8.  SITIOS WEB Y APLICACIONES DE TERCEROS {#2jxsxqh}
 
@@ -149,6 +149,6 @@ Nuestro sitio web y nuestros Servicios pueden contener enlaces a otros sitios we
 
 ## 9.  CONTÁCTENOS {#z337ya}
 
-Agradecemos cualquier solicitude, pregunta, comentario y opinion sobre este Aviso de Privacidad y sobre nuestra gestión de la información personal. Si tiene solicitudes, preguntas, inquietudes u opiniones, siempre puede ponerse en contacto con nosotros de las siguientes maneras. Para su protección, es posible que necesitemos verificar su identidad antes de atender su solicitud, por ejemplo, verificando que la información que utilizó para contactarnos coincide con la información que tenemos registrada.
+Agradecemos cualquier solicitud, pregunta, comentario y opinión sobre este Aviso de Privacidad y sobre nuestra gestión de la información personal. Si tiene solicitudes, preguntas, inquietudes u opiniones, siempre puede ponerse en contacto con nosotros de las siguientes maneras. Para su protección, es posible que necesitemos verificar su identidad antes de atender su solicitud, por ejemplo, verificando que la información que utilizó para contactarnos coincide con la información que tenemos registrada.
 
 **Correo electrónico:**   info@phillycommunitywireless.org
