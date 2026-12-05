@@ -1,6 +1,8 @@
 ---
 date: 2026-10-02
 layout: fellowship
+header_photo: "/images/nkcdc-drone.jpg"
+header_alt: "Vista aérea de casas en hilera y la línea del tren elevado en el norte de Filadelfia."
 kicker: "Un programa de Philly Community Wireless"
 lead: "La Beca de Internet Público (Public Internet Fellowship) invita a artistas, tecnólogos y residentes locales a usar nuestra red como plataforma para medios comunitarios."
 title: "Beca de Internet Público"
@@ -8,25 +10,41 @@ description: "La Beca de Internet Público (Public Internet Fellowship) invita a
 logo_grids:
   board:
     - name: "Kensington Corridor Trust"
+      rep: "Jasmin Vélez"
+      rep_title: "Directora de Alianzas del Ecosistema"
       link: "https://kctphilly.org/"
       img: "/images/partners/kct.png"
     - name: "Norris Square Neighborhood Project"
+      rep: "Abigail Torres Meléndez"
+      rep_title: "Gerente de Comunicaciones y Eventos"
       link: "https://www.myneighborhoodproject.org"
       img: "/images/partners/nsnp.png"
     - name: "New Kensington CDC"
+      rep: "Tess Watts"
+      rep_title: "Gerente de Comunicaciones"
       link: "https://nkcdc.org/"
       img: "/images/partners/nkcdc.svg"
     - name: "HACE"
+      rep: "Stasia Monteiro"
+      rep_title: "Dirección del Programa NAC"
       link: "https://www.hacecdc.org/"
       img: "/images/partners/hace.png"
     - name: "Historic Fair Hill"
-      link: "https://historicfairhill.com"
+      rep: "Kerry Roeder"
+      rep_title: "Directora Ejecutiva"
+      link: "https://historicfairhill.com/"
       img: "/images/partners/historicfairhill.jpeg"
     - name: "Taller Puertorriqueño"
+      rep: "Erikka Goslin"
+      rep_title: "Directora Ejecutiva y CEO"
       link: "https://tallerpr.org/"
       img: "/images/partners/taller.png"
     - name: "César Andreu Iglesias Community Garden"
+      rep: "Mike Moran"
       link: "https://iglesiasgardens.com/"
+    - name: "Land Stewards Union"
+      rep: "Taussy Valcarcel"
+      link: "https://iglesiasgardens.com/philadelphia-land-stewards-union/"
 ---
 
 ## Acerca de la beca
@@ -57,6 +75,6 @@ Invitamos a los patrocinadores interesados a ponerse en contacto con nosotros. E
 
 ## Patrocinadores
 
-El programa piloto de la Beca de Internet Público cuenta con el apoyo financiero de People's Media Fund, a través de su Future Fund. El financiamiento adicional en especie de la William Penn Foundation y de la Claneil Foundation ha hecho posible esta iniciativa.
+El programa piloto de la Beca de Internet Público cuenta con el apoyo financiero de [People's Media Fund](https://www.peoplesmediafund.org/), a través de su Future Fund. El financiamiento adicional en especie de la [William Penn Foundation](https://williampennfoundation.org/) y de la [Claneil Foundation](https://claneil.org/) ha hecho posible esta iniciativa.
 
 Ve todos los patrocinadores de PCW en nuestra [página de Patrocinadores](/es/about/funders/).

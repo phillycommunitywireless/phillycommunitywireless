@@ -1,34 +1,52 @@
 ---
 date: 2026-10-02
 layout: fellowship
+header_photo: "/images/nkcdc-drone.jpg"
+header_alt: "Aerial view of rowhouses and the elevated train line in North Philadelphia."
 kicker: "A program of Philly Community Wireless"
 lead: "The Public Internet Fellowship invites local artists, technologists, and residents to use our network as a platform for community media."
 images:
-  - "/images/pif-share.png"
+  - "/images/nkcdc-drone.jpg"
 title: "Public Internet Fellowship"
 description: "The Public Internet Fellowship invites local artists, technologists, and residents to build community media on Philly Community Wireless's free public Wi-Fi network in Norris Square, Fairhill, and Kensington."
 logo_grids:
   board:
     - name: "Kensington Corridor Trust"
+      rep: "Jasmin Vélez"
+      rep_title: "Director of Ecosystem Partnerships"
       link: "https://kctphilly.org/"
       img: "/images/partners/kct.png"
     - name: "Norris Square Neighborhood Project"
+      rep: "Abigail Torres Meléndez"
+      rep_title: "Communications and Events Manager"
       link: "https://www.myneighborhoodproject.org"
       img: "/images/partners/nsnp.png"
     - name: "New Kensington CDC"
+      rep: "Tess Watts"
+      rep_title: "Communications Manager"
       link: "https://nkcdc.org/"
       img: "/images/partners/nkcdc.svg"
     - name: "HACE"
+      rep: "Stasia Monteiro"
+      rep_title: "NAC Program Director"
       link: "https://www.hacecdc.org/"
       img: "/images/partners/hace.png"
     - name: "Historic Fair Hill"
-      link: "https://historicfairhill.com"
+      rep: "Kerry Roeder"
+      rep_title: "Executive Director"
+      link: "https://historicfairhill.com/"
       img: "/images/partners/historicfairhill.jpeg"
     - name: "Taller Puertorriqueño"
+      rep: "Erikka Goslin"
+      rep_title: "Executive Director and CEO"
       link: "https://tallerpr.org/"
       img: "/images/partners/taller.png"
     - name: "César Andreu Iglesias Community Garden"
+      rep: "Mike Moran"
       link: "https://iglesiasgardens.com/"
+    - name: "Land Stewards Union"
+      rep: "Taussy Valcarcel"
+      link: "https://iglesiasgardens.com/philadelphia-land-stewards-union/"
 ---
 
 ## About the Fellowship
@@ -61,6 +79,6 @@ We welcome sponsors to reach out with interest. Additional support goes directly
 
 ## Funders
 
-Funded support for the Public Internet Fellowship pilot is provided by People's Media Fund through its Future Fund. Additional in-kind funding from the William Penn Foundation and the Claneil Foundation has made this initiative possible.
+Funded support for the Public Internet Fellowship pilot is provided by [People's Media Fund](https://www.peoplesmediafund.org/) through its Future Fund. Additional in-kind funding from the [William Penn Foundation](https://williampennfoundation.org/) and the [Claneil Foundation](https://claneil.org/) has made this initiative possible.
 
 See all of PCW's funders on our [Funders page](/about/funders/).
