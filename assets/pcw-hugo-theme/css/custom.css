@@ -714,3 +714,73 @@ footer {
   margin-top: .2rem;
   font-weight: 400;
 }
+
+/* Resource list segment (segments/resource-list.html) */
+.resource-grid {
+  display: grid;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media screen and (min-width: 60em) {
+  .resource-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.resource-card {
+  padding: 1.5rem 1.25rem;
+}
+@media screen and (min-width: 30em) {
+  .resource-card {
+    padding: 2rem;
+  }
+}
+.resource-heading {
+  border-bottom: dotted .375rem var(--lilac);
+  color: var(--dark-blue);
+  margin: 0 0 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.resource-heading span {
+  display: block;
+}
+.resource-category {
+  font-size: 1rem;
+  line-height: 1.4;
+  margin-bottom: .35rem;
+}
+.resource-name {
+  font-size: 2rem;
+  line-height: 1.15;
+}
+.resource-languages {
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-top: .35rem;
+}
+.resource-fields {
+  margin: 0;
+}
+.resource-field + .resource-field {
+  margin-top: 1rem;
+}
+.resource-fields dt {
+  color: var(--dark-blue);
+  font-size: 1rem;
+  font-weight: 700;
+}
+.resource-fields dd {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin: .15rem 0 0;
+  overflow-wrap: break-word;
+}
+.resource-fields dd a {
+  text-decoration: underline;
+}
+.resource-fields dd a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
