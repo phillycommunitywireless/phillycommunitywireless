@@ -36,6 +36,10 @@ other = "Enviar"
 
 [taxonomyPageList]
 other = "A continuación encontrará las páginas asociadas a “{{ .Title }}”"
+
+[footerDonate]
+other = "Donaciones"
+
 [footerLocation]
 other = "Ubicación"
 

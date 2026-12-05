@@ -1,6 +1,7 @@
 ---
 date: 2025-11-20
 title: "Support PCW"
+description: "Donate to Philly Community Wireless, a nonprofit project building free, community-controlled Wi-Fi in North Philadelphia. Donations are tax-deductible to the extent allowed by law."
 # header_photo: "/images/wifisign.jpg"
 header_photo: "/images/web updates/clearfield-panorama.jpg"
 header_alt: "A wide panorama photo with 4 PCW volunteers on a roof building a base structure, with houses, a school, and a church in view."
@@ -33,7 +34,7 @@ segments:
     - template: call-to-action-photo-right
       class: bg-pcw
       title: "Why Support PCW?"
-      text: Our cost-effective wireless network connects thousands of users to the internet. **Just $100** covers the cost of one new device to add to our network, and can save multiple households hundreds of dollars per year. 
+      text: Our cost-effective wireless network connects thousands of users to the internet. **Just $100** covers the cost of one new device to add to our network, and can save multiple households hundreds of dollars per year. Philly Community Wireless is a nonprofit, charitable project of Movement Alliance Project, a 501(c)(3) public charity. Donations are tax-deductible to the extent allowed by law.
       text_class: bg-light-gray pa4 mv3 ba bw1 b--pcw-dark-blue
       photo: "/images/web updates/View_HACE_Equipment.jpg"
       photo_alt_text: "A white rectangular access point device pointing down from high up towards blocks of rowhomes."
@@ -58,6 +59,8 @@ segments:
 
 
 We believe that internet access is a human right.
+
+{{< button-custom href="https://www.every.org/philly-community-wireless" text="Donate">}}
 
 Since 2020, our work has proven that when community members come together to construct, expand, and leverage shared wireless internet networks, tens of thousands of people can access the internet in private and public spaces.
 

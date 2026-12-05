@@ -36,6 +36,10 @@ other = "Send"
 
 [taxonomyPageList]
 other = "Below you will find pages that utilize the taxonomy term “{{ .Title }}”"
+
+[footerDonate]
+other = "Donate"
+
 [footerLocation]
 other = "Location"
 
