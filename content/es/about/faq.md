@@ -12,7 +12,7 @@ aliases:
 
 ### ¿Qué es Philly Community Wireless?
 
-Philly Community Wireless es una organización comunitaria que desarrolla redes de controlado por la comunidad en el norte de Filadelfia. Somos un grupo de trabajo de organizadores, tecnólogos, académicos, maestros y miembros de la comunidad de Filadelfia. Buscamos abordar la brecha digital de la ciudad con tecnologías de red de malla controladas por la comunidad.
+Philly Community Wireless es una organización comunitaria que desarrolla redes controladas por la comunidad en el norte de Filadelfia. Somos un grupo de trabajo de organizadores, tecnólogos, académicos, maestros y miembros de la comunidad de Filadelfia. Buscamos abordar la brecha digital de la ciudad con tecnologías de red de malla controladas por la comunidad.
 
 Las redes de malla permiten compartir una sola conexión a Internet entre un grupo más amplio de usuarios, con muy poco costo o infraestructura necesaria. Con la ayuda de [PhillyWisper](https://phillywisper.net), un proveedor de servicios de Internet inalámbrico que defiende la neutralidad de la red, hemos instalado nuestra red wifi en muchas zonas de Norris Square, Fairhill y Kensington, y seguimos ampliándola.
 
@@ -82,11 +82,11 @@ Si tienes alguna pregunta o quieres ser voluntario de Philly Community Wireless,
 
 ### ¿En qué consiste la instalación de una antena en el techo?
 
-Una instalación normal toma unas horas y, con frecuencia, requiere instalar una antena en el techo  o en la fachada exterior con línea de visión directa a un "sitio alto" de PhillyWisper. El enrutador y las antenas de interior se pueden instalar dentro de la casa, y a menudo tratamos de instalar una antena repetidora en el techo o en un costado del edificio para distribuir la señal por toda la zona. Para obtener más información, consulta nuestra [página de instalaciones](https://docs.phillycommunitywireless.org/es/installations/installations).
+Una instalación normal toma unas horas y, con frecuencia, requiere instalar una antena en el techo o en la fachada exterior con línea de visión directa a un "sitio alto" de PhillyWisper. El enrutador y las antenas de interior se pueden instalar dentro de la casa, y a menudo tratamos de instalar una antena repetidora en el techo o en un costado del edificio para distribuir la señal por toda la zona. Para obtener más información, consulta nuestra [página de instalaciones](https://docs.phillycommunitywireless.org/es/installations/installations).
 
 ### Si alojo una antena en mi techo, ¿cómo afecta esto a la integridad estructural de mi casa? ¿Habrá que hacer perforaciones adicionales?
 
-En algunos hogares solo necesitará una antena de interior, enchufada a un tomacorriente. En los hogares que requieren una instalación en el techo, la antena se sujeta a una chimenea, a un poste existente o se asegurará en un soporte de techo no penetrante. Los cables pueden pasar por agujeros que ya existen en tu casa. Para obtener más información, consulta nuestra [página de instalaciones](https://docs.phillycommunitywireless.org/es/installations/installations).
+En algunos hogares solo se necesitará una antena de interior, enchufada a un tomacorriente. En los hogares que requieren una instalación en el techo, la antena se sujeta a una chimenea, a un poste existente o se asegura en un soporte de techo no penetrante. Los cables pueden pasar por agujeros que ya existen en tu casa. Para obtener más información, consulta nuestra [página de instalaciones](https://docs.phillycommunitywireless.org/es/installations/installations).
 
 ### ¿Cuánto costará la electricidad para mantener la radio encendida?
 

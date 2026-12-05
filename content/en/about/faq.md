@@ -14,7 +14,7 @@ aliases:
 
 Philly Community Wireless is a community organization developing community-controlled networks in North Philadelphia. We are a working group of organizers, technologists, academics, teachers, and community members in Philadelphia. We seek to address the city's digital divide with community-controlled mesh network technologies.  
 
-Mesh networks allow a single Internet connection to be shared among a broader group of users with very little cost or infrastructure required. With the help of [PhillyWisper](https://phillywisper.net), a pro-net neutrality, wireless internet service provider, we have installed our Wifi network in many areas throughout Norris Square, Fairhill, and Kensington and continue to expand. 
+Mesh networks allow a single Internet connection to be shared among a broader group of users with very little cost or infrastructure required. With the help of [PhillyWisper](https://phillywisper.net), a pro-net neutrality, wireless internet service provider, we have installed our Wi-Fi network in many areas throughout Norris Square, Fairhill, and Kensington and continue to expand. 
 
 We incorporate participatory design and technical training for the community that empowers self-maintenance and growth of this free network connection. In addition, we partner with organizations that help residents connect with digital resources, including no-cost or low-cost devices and digital skills classes.  
 
@@ -22,13 +22,13 @@ For a condensed list of available digital resources, [click here](/resources/).
 
 For more information on our partner, PhillyWisper, see their [FAQ](https://phillywisper.net/faq/).
 
-### What areas of the Norris Square neighborhood currently have Wifi?
+### What areas of the Norris Square neighborhood currently have Wi-Fi?
 
-The free public Wifi network should be accessible in most areas of Norris Square Park and the surrounding streets, approximately in a half square mile area. For updates on upcoming installs and service expansions, see [our map](https://map.phillycommunitywireless.org/) or [sign up for our newsletter](https://phillycommunitywireless.us5.list-manage.com/subscribe?u=7a97e4278a5833f5505a85940&id=6af414f631).
+The free public Wi-Fi network should be accessible in most areas of Norris Square Park and the surrounding streets, approximately in a half square mile area. For updates on upcoming installs and service expansions, see [our map](https://map.phillycommunitywireless.org/) or [sign up for our newsletter](https://phillycommunitywireless.us5.list-manage.com/subscribe?u=7a97e4278a5833f5505a85940&id=6af414f631).
 
-Grant funding and [recurring donors](https://phillycommunitywireless.allyrafundraising.com) are enabling us to grow the network through Norris Square, Fairhill, and Kensington. Our goal is to connect residents, in their homes and in public spaces, to high-speed, free internet, for at least the next decade (the length of the agreement with our bandwidth provider, PhillyWisper).
+Grant funding and [recurring donors](https://www.every.org/philly-community-wireless) are enabling us to grow the network through Norris Square, Fairhill, and Kensington. Our goal is to connect residents, in their homes and in public spaces, to high-speed, free internet, for at least the next decade (the length of the agreement with our bandwidth provider, PhillyWisper).
 
-### What is the public Wifi network name?
+### What is the public Wi-Fi network name?
 
 Philly Community Wireless
 
@@ -48,7 +48,7 @@ The technical shape of mesh networks (interconnected, resilient) thus reflects t
 
 For technical information on the project, please see our [Docs page](https://docs.phillycommunitywireless.org).
 
-### Is the Wifi actually free?
+### Is the Wi-Fi actually free?
 
 Yes, as long as PCW exists, you will never be asked for your payment information to access our public network.
 
@@ -62,7 +62,7 @@ We don’t track the websites you visit. We keep only the basic data necessary t
 
 By joining our network you agree to share the available bandwidth with others. Please be mindful of downloading large amounts of media, especially when others may be using the network during the day. 
 
-When connecting to the public network, use the same standard precautions you would at a coffee shop or airport. Because our network is open, the Wifi signal itself isn’t encrypted, which is covered in the Security Warning on our [Terms of Service page](/termsofservice/). Most websites use https by default these days, which keeps what you send to them private, and you can use a VPN service to be extra safe. Our network also has the usual client device isolation, which makes it harder for another device on the network to reach yours.
+When connecting to the public network, use the same standard precautions you would at a coffee shop or airport. Because our network is open, the Wi-Fi signal itself isn’t encrypted, which is covered in the Security Warning on our [Terms of Service page](/termsofservice/). Most websites use https by default these days, which keeps what you send to them private, and you can use a VPN service to be extra safe. Our network also has the usual client device isolation, which makes it harder for another device on the network to reach yours.
 
 ### Can I get hacked? Is my personal information protected?
 

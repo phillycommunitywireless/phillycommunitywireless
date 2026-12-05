@@ -51,11 +51,11 @@ logo_grids:
 
 Philly Community Wireless (PCW) opera una red Wi-Fi pública y gratuita, controlada por la comunidad, en los vecindarios de Norris Square, Fairhill y Kensington, en el norte de Filadelfia.
 
-Gracias al financiamiento del People's Media Fund, un pequeño grupo de becarios serán acogidas individualmente por una organización vecinal que cuida un espacio público, y crearán e instalarán obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.
+Gracias al financiamiento del People's Media Fund, un pequeño grupo de becarios serán acogidos individualmente por una organización vecinal que cuida un espacio público, y crearán e instalarán obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.
 
 <div class="pif-tracks">
 
-**Los proyectos prácticos** son proyectos de información cívica diseñadas para el uso cotidiano en los vecindarios, como pantallas de llegada de autobuses o alertas de calidad del aire.
+**Los proyectos prácticos** son proyectos de información cívica diseñados para el uso cotidiano en los vecindarios, como pantallas de llegada de autobuses o alertas de calidad del aire.
 
 **Los proyectos creativos** son instalaciones de medios más grandes, como esculturas de luz al aire libre o narraciones del vecindario con realidad aumentada.
 

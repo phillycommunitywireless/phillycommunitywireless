@@ -164,7 +164,7 @@ segments:
         - partner:
             partner_name: "Philly Bridge & Jawn (PB&J)"
             partner_link: "https://www.instagram.com/phillybridgeandjawn/"
-            img_src: "/images/partners/pb&j.png"
+            img_src: "/images/partners/pbj.png"
             img_alt: "Philly Bridge and Jawn"
         - partner:
             partner_name: "Poor People's Army"

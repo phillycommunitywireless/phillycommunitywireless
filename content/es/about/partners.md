@@ -164,7 +164,7 @@ segments:
         - partner:
             partner_name: "Philly Bridge & Jawn (PB&J)"
             partner_link: "https://www.instagram.com/phillybridgeandjawn/"
-            img_src: "/images/partners/pb&j.png"
+            img_src: "/images/partners/pbj.png"
             img_alt: "Philly Bridge and Jawn"
         - partner:
             partner_name: "Poor People's Army"
@@ -368,4 +368,4 @@ segments:
 
 Philly Community Wireless se asocia con decenas de organizaciones, empresas e instituciones locales para construir nuestra red comunitaria y administrar nuestra organización. Nuestros socios pueden ofrecer espacio y acceso a propiedades donde podamos instalar nuestro equipo de red, conectar a los residentes locales con nuestros servicios, colaborar con nosotros en proyectos o eventos, y mucho más. 
 
-Nuestro patrocinador fiscal, Movement Alliance Project, es una organización sin fines de lucro consolidada con sede en Filadelfia que nos brinda apoyo legal y financiero, lo que permite a PCW mantenernos enfocado en nuestra misión principal: brindar un acceso básico a Internet a todas las personas en nuestra zona de servicio.
+Nuestro patrocinador fiscal, Movement Alliance Project, es una organización sin fines de lucro consolidada con sede en Filadelfia que nos brinda apoyo legal y financiero, lo que permite a PCW mantenerse enfocado en nuestra misión principal: brindar un acceso básico a Internet a todas las personas en nuestra zona de servicio.

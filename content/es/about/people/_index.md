@@ -61,4 +61,4 @@ segments:
 
 ---
 
-Philly Community Wireless está formada por un grupo central de personal, más de 50 voluntarios activos y dos consejos asesores. Para obtener más información sobre nuestros socios, incluido nuestro patrocinador fiscal, visita nuestra página de [Socios](/es/about/partners)
+Philly Community Wireless está formada por un grupo central de personal, más de 50 voluntarios activos y dos consejos asesores. Para obtener más información sobre nuestros socios, incluido nuestro patrocinador fiscal, visita nuestra página de [Socios](/es/about/partners).
