@@ -98,7 +98,7 @@ segments:
           - label: "Description"
             text: "Get a Library Card with the Free Library of Philadelphia. You can get access to language and education classes, books and magazines (physical or online), use the Internet within any Free Library around the city, and much more."
           - label: "Register for a Library Card"
-            text: "[Register here](https://catalog.freelibrary.org/MyResearch/register)."
+            text: "[Register here](https://libwww.freelibrary.org/register/online)."
           - label: "Upcoming Computer Classes"
             text: "[See schedule here](https://libwww.freelibrary.org/calendar/?type=computer-classes)."
 

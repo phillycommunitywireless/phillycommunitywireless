@@ -98,7 +98,7 @@ segments:
           - label: "Descripción"
             text: "Obtén una tarjeta de biblioteca de la Free Library of Philadelphia. Podrás acceder a clases de idiomas y educativas, libros y revistas (impresos o en línea), usar Internet en cualquier sucursal de la Free Library en toda la ciudad y mucho más."
           - label: "Solicita tu tarjeta de biblioteca"
-            text: "[Regístrate aquí](https://catalog.freelibrary.org/MyResearch/register)."
+            text: "[Regístrate aquí](https://libwww.freelibrary.org/register/online)."
           - label: "Próximas clases de computación"
             text: "[Consulta el calendario aquí](https://libwww.freelibrary.org/calendar/?type=computer-classes)."
 
