@@ -46,6 +46,7 @@ logo_grids:
     - name: "Land Stewards Union"
       rep: "Taussy Valcarcel"
       link: "https://iglesiasgardens.com/philadelphia-land-stewards-union/"
+      img: "/images/partners/land-stewards-union.png"
 ---
 
 ## Acerca de la beca
