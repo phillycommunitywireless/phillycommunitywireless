@@ -30,11 +30,6 @@ segments:
           text: "Forma parte directa de nuestro esfuerzo por conectar a los miembros de la comunidad con acceso gratuito a Internet: aloja nuestro equipo de red en tu propiedad y comparte la conexión con tus vecinos. Conoce más sobre cómo inscribirte en nuestra página [Conéctate](/es/getconnected)."
           button_text: Regístrate
           button_href: "/es/getconnected" 
-        - photo: "/images/web updates/somerset-install.jpg"
-          photo_alt_text: "Cuatro voluntarios de PCW en el techo de una casa adosada, uno subido a una escalera junto a la chimenea sosteniendo una antena."
-          text: "**¡Participa!** Hazte voluntario para ayudar a construir nuestras redes de Internet, aprender nuevas destrezas y marcar la diferencia en nuestra comunidad."
-          button_text: Hazte voluntario
-          button_href: "/es/volunteer"
 
     - template: call-to-action-photo-right
       class: bg-pcw

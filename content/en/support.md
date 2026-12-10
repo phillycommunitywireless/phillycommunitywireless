@@ -30,11 +30,6 @@ segments:
           text: "Become a direct part of our effort to connect community members to free internet access by hosting our network equipment at your property and sharing connectivity with your neighbors. Learn more about signing up on our [Get Connected page](/getconnected)."
           button_text: Become a Host
           button_href: "/getconnected" 
-        - photo: "/images/web updates/somerset-install.jpg"
-          photo_alt_text: "Four PCW volunteers on a rowhouse roof, one up a ladder at the chimney holding an antenna in place."
-          text: "**Get involved!** Volunteer to help build our internet networks, learn new skills, and make a difference in our community."
-          button_text: Volunteer
-          button_href: "/volunteer"
 
     - template: call-to-action-photo-right
       class: bg-pcw
