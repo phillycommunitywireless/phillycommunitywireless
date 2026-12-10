@@ -30,7 +30,7 @@ Philly Community Wireless es un proyecto caritativo sin fines de lucro de Moveme
 
 La red wifi pública y gratuita debería estar disponible en la mayor parte de Norris Square Park y las calles de los alrededores, en un área de aproximadamente media milla cuadrada. Para obtener novedades sobre próximas instalaciones y ampliaciones del servicio, consulta [nuestro mapa](https://map.phillycommunitywireless.org/) o [suscríbete a nuestro boletín](https://phillycommunitywireless.us5.list-manage.com/subscribe?u=7a97e4278a5833f5505a85940&id=6af414f631).
 
-Gracias a subvenciones, estamos ampliando la red alrededor de Norris Square hacia el norte, sobre todo en Fairhill y Kensington. Nuestro objetivo es conectar a los residentes, en sus hogares y en espacios públicos, a Internet gratuito de alta velocidad durante al menos la próxima década (la duración del acuerdo con nuestro proveedor de ancho de banda, PhillyWisper).
+Gracias a subvenciones y a [donantes recurrentes](https://www.every.org/philly-community-wireless), estamos ampliando la red en Norris Square, Fairhill y Kensington. Nuestro objetivo es conectar a los residentes, en sus hogares y en espacios públicos, a Internet gratuito de alta velocidad durante al menos la próxima década (la duración del acuerdo con nuestro proveedor de ancho de banda, PhillyWisper).
 
 ### ¿Cuál es el nombre de la red wifi pública?
 
