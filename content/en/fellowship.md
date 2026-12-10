@@ -71,6 +71,24 @@ The organizations with representatives on the Advisory Board are as follows:
 
 {{< logo-grid "board" >}}
 
+### About the board members
+
+Jasmin Vélez is a Boricua practitioner-scholar raised in Puerto Rico and Kensington. She brings more than a decade of community development and anti-displacement work across North Philadelphia to KCT's mission to keep land and property in community hands.
+
+Abigail Torres Meléndez is a communications professional, documentary filmmaker, and community storyteller born in Puerto Rico and raised in Philadelphia. She is also the co-founder and Executive Director of Somos Society, a nonprofit dedicated to preserving and sharing the history of Philadelphia's Puerto Rican community.
+
+Stasia Monteiro joined HACE in 2015, where they lead community engagement initiatives alongside people in Eastern North Philadelphia to enhance local quality of life. Stasia has over 14 years combined work experience in community engagement, project management, and education.
+
+Since 2020, Kerry Roeder has worked at Historic Fair Hill, a community nonprofit in North Philly committed to environmental justice, literacy as liberation, and community connection. Prior to her work in Fairhill, Kerry spent more than a decade serving students and families in New York City as a school librarian, English teacher, and administrator.
+
+Erikka Goslin, MSS, LSW, is the Executive Director of Taller Puertorriqueño, Pennsylvania's largest Latino arts and culture organization, where she served as Interim Executive Director from early 2024. She brings over 15 years of experience in nonprofit work, social work, and community engagement.
+
+Taussy Valcarcel is the co-chair of the Philadelphia Land Stewards Union. Taussy is a Puerto Rican resident of North Philadelphia and an activist for her community.
+
+Tess Watts is the Communications Manager at New Kensington Community Development Corporation (NKCDC).
+
+Michael Gonzalo Moran is a board member and gardener at the César Andreu Iglesias Community Garden in Kensington, a neighborhood he has been part of for more than 30 years.
+
 ## Get involved
 
 Interested applicants with inquiries about eligibility can reach us at [info@phillycommunitywireless.org](mailto:info@phillycommunitywireless.org).
