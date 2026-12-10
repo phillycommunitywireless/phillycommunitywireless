@@ -85,6 +85,10 @@ Erikka Goslin, MSS, LSW, is the Executive Director of Taller Puertorriqueño, Pe
 
 Taussy Valcarcel is the co-chair of the Philadelphia Land Stewards Union. Taussy is a Puerto Rican resident of North Philadelphia and an activist for her community.
 
+Tess Watts is the Communications Manager at New Kensington Community Development Corporation (NKCDC).
+
+Michael Gonzalo Moran is a board member and gardener at the César Andreu Iglesias Community Garden in Kensington, a neighborhood he has been part of for more than 30 years.
+
 ## Get involved
 
 Interested applicants with inquiries about eligibility can reach us at [info@phillycommunitywireless.org](mailto:info@phillycommunitywireless.org).
