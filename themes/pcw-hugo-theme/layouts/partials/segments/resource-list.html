@@ -1,0 +1,25 @@
+{{- /*
+  A list of resource cards. Each resource takes a name, an optional category
+  and languages line, and a list of fields (label + markdown text).
+*/ -}}
+<section class="resource-list cf center w-75-l w-100 ph3 ph0-l pt3 pb4 {{ .class }}">
+  <ul class="resource-grid" role="list">
+    {{ range .resources }}
+    <li class="resource-card bg-near-white">
+      <h2 class="resource-heading">
+        {{ with .category }}<span class="resource-category">{{ . }}<span class="clip">: </span></span>{{ end }}
+        <span class="resource-name">{{ .name }}</span>
+        {{ with .languages }}<span class="resource-languages">({{ . }})</span>{{ end }}
+      </h2>
+      <dl class="resource-fields nested-links">
+        {{ range .fields }}
+        <div class="resource-field">
+          <dt>{{ .label }}</dt>
+          <dd>{{ .text | markdownify }}</dd>
+        </div>
+        {{ end }}
+      </dl>
+    </li>
+    {{ end }}
+  </ul>
+</section>
