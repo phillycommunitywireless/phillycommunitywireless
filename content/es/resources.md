@@ -29,7 +29,7 @@ segments:
           - label: "Lugar"
             text: "1915 N 11th St, Philadelphia PA 19122."
           - label: "Contacto y línea directa de soporte técnico"
-            text: "Llama al [215-204-7445](tel:+12152047445) o envía un correo electrónico a techforphilly@temple.edu."
+            text: "Llama al [215-204-7445](tel:+12152047445) o envía un correo electrónico a techforphilly@temple.edu. Obtén más información [aquí](https://lenfestcenter.temple.edu/Digital-Access-Center)."
 
       - category: "Capacitación en alfabetización digital y soporte técnico"
         name: "TechOWL Community Space"
@@ -70,7 +70,7 @@ segments:
           - label: "Lugar y horario"
             text: "Varía."
           - label: "Inscripción"
-            text: "Obtén más información [aquí](https://beyondliteracy.org/digitalskills/)."
+            text: "Llama al [215-474-1235](tel:+12154741235) y obtén más información [aquí](https://beyondliteracy.org/digitalskills/)."
 
       - category: "Capacitación en alfabetización digital"
         name: "Esperanza Hope Digital Skills"
@@ -81,7 +81,7 @@ segments:
           - label: "Lugar y horario"
             text: "Varía."
           - label: "Inscripción"
-            text: "Llama al [215-297-4641](tel:+12152974641) y obtén más información [aquí](https://esperanza.eastern.edu/portfolio/hope-digital-skills-program/)."
+            text: "Llama al [215-297-4641](tel:+12152974641) o escribe a digitalskills@esperanza.us, y obtén más información [aquí](https://esperanza.eastern.edu/portfolio/hope-digital-skills-program/)."
 
       - category: "Capacitación en alfabetización digital"
         name: "Generations on Line"
