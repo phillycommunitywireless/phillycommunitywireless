@@ -7,6 +7,8 @@
   <div class="partner-card">
     {{- with $item.img }}
     {{ partial "responsive-image.html" (dict "src" . "alt" $item.name "sizes" "180px" "widths" (slice 200 400 600)) }}
+    {{- else }}
+    <div class="partner-logo-blank" aria-hidden="true"></div>
     {{- end }}
     <div class="partner-desc f4">
       {{- if $item.link }}

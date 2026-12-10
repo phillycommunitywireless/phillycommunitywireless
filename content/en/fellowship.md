@@ -44,9 +44,11 @@ logo_grids:
     - name: "César Andreu Iglesias Community Garden"
       rep: "Mike Moran"
       link: "https://iglesiasgardens.com/"
+      img: "/images/partners/iglesias-gardens.jpg"
     - name: "Land Stewards Union"
       rep: "Taussy Valcarcel"
       link: "https://iglesiasgardens.com/philadelphia-land-stewards-union/"
+      img: "/images/partners/land-stewards-union.png"
 ---
 
 ## About the Fellowship
