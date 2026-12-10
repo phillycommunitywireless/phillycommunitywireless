@@ -699,6 +699,10 @@ footer {
   height: 84px;
   object-fit: contain;
 }
+.pif-body .partner-logo-blank {
+  height: 6.5rem;
+  width: 100%;
+}
 .pif-body .partner-desc {
   max-width: 180px;
   text-align: center;
