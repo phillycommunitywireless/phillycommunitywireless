@@ -18,7 +18,7 @@ segments:
           - label: "Description"
             text: "Designed to assist local community members in Philadelphia with information on Internet access, digital literacy training, and basic technical support issues. Digital Navigators can also help you enroll for discounted internet when available."
           - label: "Contact"
-            text: "For contact information about the Digital Navigator programs at Drexel's Excite Center, Beyond Literacy, and SEAMAAC, see the [city's website](https://www.phila.gov/2020-06-23-call-a-digital-navigator-today/). Alternatively, call [311](tel:311) to make an appointment with a Digital Navigator."
+            text: "For contact information about the Digital Navigator programs at Beyond Literacy, Esperanza, Drexel's ExCITe Center, and SEAMAAC, see the [city's website](https://www.phila.gov/services/education-learning/get-help-with-technology/get-help-from-a-digital-navigator/). Alternatively, call [311](tel:311) to make an appointment with a Digital Navigator."
 
       - category: "Digital Literacy Training and Technical Support"
         name: "Digital Access Center at Temple University"
@@ -45,11 +45,11 @@ segments:
         name: "PCs for People"
         fields:
           - label: "Description"
-            text: "Provides refurbished computers to eligible customers for affordable prices. To place an order, you will need photo identification and documentation of current enrollment in an income-based government assistance program OR documentation of current household income (under 200% of the federal poverty line or under 60% of the area median income)."
+            text: "Provides refurbished computers to eligible customers for affordable prices. To place an order, you will need photo identification and documentation of current enrollment in an income-based government assistance program OR documentation of current household income (generally under 80% of the area median income)."
           - label: "Shop online"
             text: "[Shop here](https://pcsrefurbished.com/sales/salesHome)."
           - label: "Contact"
-            text: "Call [215-621-8118](tel:+12156218118) or email philadelphia@pcsforpeople.org."
+            text: "Call [877-450-8585](tel:+18774508585) or email sales@pcsforpeople.com."
 
       - category: "English and Digital Skills Training"
         name: "The Welcoming Center"
@@ -91,7 +91,7 @@ segments:
           - label: "Learn more"
             text: "See more information about Generations on Line [here](https://www.generationsonline.com/)."
           - label: "Contact"
-            text: "Call Katie Burke at [215-222-6400](tel:+12152226400)."
+            text: "Call [215-222-6400](tel:+12152226400)."
 
       - name: "Free Library of Philadelphia"
         fields:
@@ -114,7 +114,7 @@ segments:
     subtitle: Sign up to stay up-to-date on Philly Community Wireless and digital resources in Philadelphia.
 
 ---
-**Last Updated**: September 27, 2026
+**Last Updated**: December 10, 2026
 
 *******
 Below are some resources to help you connect to affordable or free internet access, take digital literacy classes, and more. Check them out!

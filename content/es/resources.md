@@ -18,9 +18,9 @@ segments:
           - label: "Descripción"
             text: "Un servicio diseñado para ayudar a los miembros de la comunidad de Filadelfia con información sobre el acceso a Internet, capacitación de alfabetización digital y problemas básicos de soporte técnico. Los Navegadores Digitales (Digital Navigators) también pueden ayudarte a inscribirte en programas de Internet asequible cuando estén disponibles."
           - label: "Contacto"
-            text: "Para obtener la información de contacto de los programas de Navegadores Digitales del Excite Center de Drexel, Beyond Literacy y SEAMAAC, consulta el [sitio web de la ciudad](https://www.phila.gov/2020-06-23-call-a-digital-navigator-today/). También puedes llamar al [311](tel:311) y seleccionar la opción 6 para hacer una cita con un Navegador Digital."
+            text: "Para obtener la información de contacto de los programas de Navegadores Digitales de Beyond Literacy, Esperanza, el ExCITe Center de Drexel y SEAMAAC, consulta el [sitio web de la ciudad](https://www.phila.gov/services/education-learning/get-help-with-technology/get-help-from-a-digital-navigator/). También puedes llamar al [311](tel:311) para hacer una cita con un Navegador Digital."
 
-      - category: "Capacitación de alfabetización digital y soporte técnico"
+      - category: "Capacitación en alfabetización digital y soporte técnico"
         name: "Digital Access Center at Temple University"
         languages: "inglés"
         fields:
@@ -45,11 +45,11 @@ segments:
         name: "PCs for People"
         fields:
           - label: "Descripción"
-            text: "Ofrece computadoras reacondicionadas a precios asequibles a los clientes que cumplan con los requisitos. Para hacer un pedido, necesitarás una identificación con foto y documentos que demuestren tu inscripción actual en un programa de asistencia del gobierno basado en los ingresos, O documentos que demuestren los ingresos actuales de tu hogar (por debajo del 200% del nivel federal de pobreza o por debajo del 60% del ingreso medio del área)."
+            text: "Ofrece computadoras reacondicionadas a precios asequibles a los clientes que cumplan con los requisitos. Para hacer un pedido, necesitarás una identificación con foto y documentos que demuestren tu inscripción actual en un programa de asistencia del gobierno basado en los ingresos, O documentos que demuestren los ingresos actuales de tu hogar (por lo general, por debajo del 80% del ingreso medio del área)."
           - label: "Compra en línea"
             text: "[Compra aquí](https://pcsrefurbished.com/sales/salesHome)."
           - label: "Contacto"
-            text: "Llama al [215-621-8118](tel:+12156218118) o envía un correo electrónico a philadelphia@pcsforpeople.org."
+            text: "Llama al [877-450-8585](tel:+18774508585) o envía un correo electrónico a sales@pcsforpeople.com."
 
       - category: "Capacitación en habilidades digitales e inglés"
         name: "The Welcoming Center"
@@ -91,7 +91,7 @@ segments:
           - label: "Más información"
             text: "Obtén más información sobre Generations on Line [aquí](https://www.generationsonline.com/)."
           - label: "Contacto"
-            text: "Llama a Katie Burke al [215-222-6400](tel:+12152226400)."
+            text: "Llama al [215-222-6400](tel:+12152226400)."
 
       - name: "Free Library of Philadelphia"
         fields:
@@ -114,7 +114,7 @@ segments:
     subtitle: Suscríbete para mantenerte al día sobre Philly Community Wireless y los recursos digitales en Filadelfia.
 
 ---
-**Última actualización**: 27 de septiembre de 2026
+**Última actualización**: 10 de diciembre de 2026
 
 *******
 A continuación encontrarás algunos recursos que te ayudarán a conectarte a Internet gratis o asequible, a tomar clases de capacitación de alfabetización digital y mucho más. ¡Échales un vistazo!
