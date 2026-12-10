@@ -1,4 +1,5 @@
-<section class="cf center w-75-l w-100 pv4">
+{{ $four := eq (len .sections) 4 }}
+<section class="cf center {{ cond $four "w-90-l" "w-75-l" }} w-100 pv4">
     <div class="flex flex-wrap items-stretch mw9 center ph3-ns">
         {{- if .title -}}
         {{/* Segment titles are h2s so each page keeps a single h1. The homepage has no
@@ -11,13 +12,13 @@
 
         {{ range $i, $section := .sections }}
         {{ with $section }}
-        <div class="fl w-100 w-50-m w-third-l pv2 ph3">
+        <div class="fl w-100 w-50-m {{ cond $four "w-25-l" "w-third-l" }} pv2 ph3">
             <div class="h-100 bg-white flex flex-column justify-between">
                 <div>
                     <!-- <img src="{{ .photo }}" class="threebutton-img br3" alt="{{.photo_alt_text}}"> -->
                     {{ partial "responsive-image.html" (dict "style" "height: auto" "src" .photo "alt" .photo_alt_text "class" "threebutton-img br3" "sizes" "(min-width: 60em) 33vw, 100vw") }}
                     {{- if .text -}}
-                    <p class="f3 tl tc-ns mv3 lh-copy">{{ .text | markdownify }}</p>
+                    <p class="{{ cond $four "f4" "f3" }} tl tc-ns mv3 lh-copy">{{ .text | markdownify }}</p>
                 </div>
 
                 <div>

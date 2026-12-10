@@ -30,6 +30,11 @@ segments:
           text: "Become a direct part of our effort to connect community members to free internet access by hosting our network equipment at your property and sharing connectivity with your neighbors. Learn more about signing up on our [Get Connected page](/getconnected)."
           button_text: Become a Host
           button_href: "/getconnected" 
+        - photo: "/images/web updates/somerset-install.jpg"
+          photo_alt_text: "Four PCW volunteers on a rowhouse roof, one up a ladder at the chimney holding an antenna in place."
+          text: "**Get involved!** Volunteer to help build our internet networks, learn new skills, and make a difference in our community."
+          button_text: Volunteer
+          button_href: "/volunteer"
 
     - template: call-to-action-photo-right
       class: bg-pcw
@@ -42,13 +47,33 @@ segments:
         button_text: "Donate Today"
         button_href: "https://www.every.org/philly-community-wireless"
 
-    - template: text-lr
-      left:
-        title: Partners & Collaborators
-        text: "We partner with various property owners throughout North Philadelphia to build out our Wi-Fi network. Our priority is to build relationships with affordable housing organizations and other local groups focused on investing in existing communities. Other PCW partners include like-minded community organizations who provide digital access programs and services. [Click here](/about/partners/) to see our list of valued community partners."
-      right:
-        title: Funders & Supporters
-        text: "Our funders make it possible for PCW to provide free internet access to tens of thousands of community members. We are grateful for their support in realizing our mission! [Click here](/about/funders/) for more information on the funders that have invested in PCW and our community."
+    - template: card-grid
+      title: "It takes a village"
+      sections:
+        - title: Volunteers
+          text: "We love volunteers! Use your skills (whatever they are!) to give back to the Philadelphia community and support internet access for all."
+          link_text: Volunteer with us
+          link_href: "/volunteer"
+        - title: Hosts
+          text: "PCW builds our Wi-Fi network by finding individuals or organizations who agree to \"host\" our network equipment on their buildings (often rooftops)."
+          link_text: Become a host
+          link_href: "/getconnected"
+        - title: Partners
+          text: "We partner with various property owners throughout North Philadelphia to build out our Wi-Fi network."
+          link_text: Our partners
+          link_href: "/about/partners/"
+        - title: Funders
+          text: "Our funders make it possible for PCW to provide free internet access to tens of thousands of community members."
+          link_text: Our funders
+          link_href: "/about/funders/"
+        - title: Donors
+          text: "Donate to directly support our mission of bridging the digital divide in communities in Philadelphia."
+          link_text: Donate
+          link_href: "https://www.every.org/philly-community-wireless"
+        - title: Staff and advisors
+          text: "Meet the staff, board of advisors, and alumni of Philly Community Wireless."
+          link_text: Our people
+          link_href: "/about/people/"
 
   # newsletter 
     - template: newsletter-verbose

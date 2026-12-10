@@ -30,6 +30,11 @@ segments:
           text: "Forma parte directa de nuestro esfuerzo por conectar a los miembros de la comunidad con acceso gratuito a Internet: aloja nuestro equipo de red en tu propiedad y comparte la conexión con tus vecinos. Conoce más sobre cómo inscribirte en nuestra página [Conéctate](/es/getconnected)."
           button_text: Regístrate
           button_href: "/es/getconnected" 
+        - photo: "/images/web updates/somerset-install.jpg"
+          photo_alt_text: "Cuatro voluntarios de PCW en el techo de una casa adosada, uno subido a una escalera junto a la chimenea sosteniendo una antena."
+          text: "**¡Participa!** Hazte voluntario para ayudar a construir nuestras redes de Internet, aprender nuevas destrezas y marcar la diferencia en nuestra comunidad."
+          button_text: Hazte voluntario
+          button_href: "/es/volunteer"
 
     - template: call-to-action-photo-right
       class: bg-pcw
@@ -42,13 +47,33 @@ segments:
         button_text: "Dona hoy"
         button_href: "https://www.every.org/philly-community-wireless"
 
-    - template: text-lr
-      left:
-        title: Socios y colaboradores
-        text: "Nos asociamos con varios dueños de propiedades en todo el norte de Filadelfia para ampliar nuestra red de Wi-Fi. Nuestra prioridad es crear relaciones con organizaciones de vivienda asequible y otros grupos locales enfocados en invertir en las comunidades existentes. Entre los demás socios de PCW hay organizaciones comunitarias afines que ofrecen programas y servicios de acceso digital. [Haz clic aquí](/es/about/partners/) para ver nuestra lista de valiosos socios comunitarios."
-      right:
-        title: Patrocinadores y benefactores
-        text: "Nuestros patrocinadores hacen posible que PCW brinde acceso gratuito a Internet a decenas de miles de miembros de la comunidad. ¡Agradecemos su apoyo para hacer realidad nuestra misión! [Haz clic aquí](/es/about/funders/) para ver más información sobre los patrocinadores que han invertido en PCW y en nuestra comunidad."
+    - template: card-grid
+      title: "Hace falta todo un pueblo"
+      sections:
+        - title: Voluntarios
+          text: "¡Nos encantan los voluntarios! Usa tus habilidades (¡sean cuales sean!) para aportar a la comunidad de Filadelfia y apoyar el acceso a Internet para todos."
+          link_text: Hazte voluntario
+          link_href: "/es/volunteer"
+        - title: Anfitriones
+          text: "Para construir nuestra red Wi-Fi, PCW busca personas u organizaciones dispuestas a \"alojar\" nuestros equipos de red en sus edificios (a menudo, en el techo)."
+          link_text: Hazte anfitrión
+          link_href: "/es/getconnected"
+        - title: Socios
+          text: "Nos asociamos con varios dueños de propiedades en todo el norte de Filadelfia para ampliar nuestra red de Wi-Fi."
+          link_text: Nuestros socios
+          link_href: "/es/about/partners/"
+        - title: Patrocinadores
+          text: "Nuestros patrocinadores hacen posible que PCW brinde acceso gratuito a Internet a decenas de miles de miembros de la comunidad."
+          link_text: Nuestros patrocinadores
+          link_href: "/es/about/funders/"
+        - title: Donantes
+          text: "Haz una donación para apoyar directamente nuestra misión de cerrar la brecha digital en las comunidades de Filadelfia."
+          link_text: Dona
+          link_href: "https://www.every.org/philly-community-wireless"
+        - title: Personal y asesores
+          text: "Conoce al personal, al Consejo de Asesores y a los exintegrantes de Philly Community Wireless."
+          link_text: Nuestro equipo
+          link_href: "/es/about/people/"
 
   # newsletter 
     - template: newsletter-verbose

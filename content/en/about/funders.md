@@ -91,4 +91,22 @@ segments:
           link: "https://pace.princeton.edu/"
           link_text: "Pace Center for Civic Engagement"
           suffix: ", 2020"
+    - template: three-button-call-to-action
+      title: "Join us in building Internet access for everyone."
+      sections:
+        - photo: "/images/IMG_6878.jpg"
+          photo_alt_text: "A white access point device on a pole with the sky in the background."
+          text: "**Get connected!** Join our network and use our Wi-Fi service at your home, organization, or local green space."
+          button_text: Our Wi-Fi 
+          button_href: "/getconnected"
+        - photo: "/images/web updates/somerset-install.jpg"
+          photo_alt_text: "Four PCW volunteers on a rowhouse roof, one up a ladder at the chimney holding an antenna in place."
+          text: "**Get involved!** Volunteer to help build our internet networks, learn new skills, and make a difference in our community."
+          button_text: Volunteer 
+          button_href: "/volunteer"
+        - photo: "/images/web updates/Signage_Collazo.jpg"
+          photo_alt_text: "A PCW sign saying Free Wifi Available Here with PCW's contact information and logos of partner organizations."
+          text: "**Get behind us!** Support our work in providing essential internet access to individuals and families in Philadelphia."
+          button_text: Support 
+          button_href: "/support"
 ---
