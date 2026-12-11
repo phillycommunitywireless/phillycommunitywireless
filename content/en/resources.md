@@ -2,8 +2,8 @@
 layout: single
 title: Resources
 description: "Resources to help you get affordable or free internet, take digital literacy classes, and more in Philadelphia."
-header_photo: "/images/wifisign.jpg"
-header_alt: "A blue yard sign that reads Free Wifi Available at Norris Square Park, standing in the grass next to a mosaic-covered pillar, with bare trees and a blue sky behind it."
+header_photo: "/images/hero3.jpg"
+header_alt: "A Wi-Fi antenna mounted on a rooftop pipe, with Philadelphia rooftops and the skyline behind it at sunset."
 header_class: "opos-70p"
 segments:
 

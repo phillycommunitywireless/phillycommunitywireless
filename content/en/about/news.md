@@ -25,8 +25,8 @@ segments:
         href: "https://www.cnet.com/home/internet/features/alternative-broadband-networks-affordable-internet-for-the-people-one-rooftop-at-a-time/"
         date: "10/1/2023"
 
-      - photo: "/images/pcwvolunteers2.jpg"
-        photo_alt_text: "7 people posing for a group photo on a roof, with an access point on a pole and tall trees behind them."
+      - photo: "/images/web updates/Group_Crimping_HQ_Horizontal.jpg"
+        photo_alt_text: "Six people around a wooden table at PCW headquarters, crimping network cables."
         quote: "Access is about infrastructure and adoption is community buy-in."
         attribution: "Alex Wermer-Colan, in *Technical.ly*"
         outlet: "Technical.ly Philly"
