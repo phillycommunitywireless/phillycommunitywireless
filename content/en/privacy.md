@@ -121,8 +121,8 @@ cookies or to indicate when a cookie is being sent. If you delete your
 cookies, if you opt-out from cookies, or if you set your browser or
 device to decline these technologies, some Services may not function
 properly. Our Services do not currently change the way they operate upon
-detection of a [Do Not
-Track](https://www.consumer.ftc.gov/articles/0042-online-tracking)
+detection of a Do Not
+Track
 or similar signal.
 
 ***Online Analytics***
@@ -314,8 +314,8 @@ Please note that we cannot control how third party websites or online
 services you visit through our website respond to Do Not Track signals.
 Check the privacy policies of those third parties for information on
 their privacy practices. Our Services do not currently change the way
-they operate upon detection of a [Do Not
-Track](https://www.consumer.ftc.gov/articles/0042-online-tracking)
+they operate upon detection of a Do Not
+Track
 or similar signal.
 
 ## 8.  THIRD PARTY WEBSITES AND APPS {#2jxsxqh}
