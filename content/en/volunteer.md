@@ -4,53 +4,42 @@ header_photo: /images/web updates/Group_Solar_HQ.jpg
 header_alt: "12 people sitting around a table indoors with laptops and tech equipment on the table."
 
 segments: 
-  - template: call-to-action-photo-right
-    class: bg-light-gray
-    title: "Sign Up"
-    text: "We formed as a grassroots, volunteer-led coalition, and our dedicated team of staff regularly onboard new volunteers from the Philly area to help build and sustain our network. We invite you to join and participate in our organization!
-
-
-If you’re interested in getting involved, please fill out our [Volunteer Sign-Up Form](https://tally.so/r/w2ODaj). "
-    photo: "/images/web updates/hart-lane-volunteers.jpg"
-    photo_alt_text: "Volunteers in PCW shirts working on a rowhome roof beside an access point on a tripod mount, with the neighborhood behind them."
-    button: 
-      button_text: "Sign Up to Volunteer"
-      button_href: "https://tally.so/r/w2ODaj"
-    # no_button_arrow: "true"
-
   - template: text-lr
     left:
-        title: "Tech"
+        title: "Installs"
         text: "
-        Volunteer for technical work with PCW, which includes installing equipment in homes and on rooftops throughout Philadelphia, attending in-person trainings in Norris Square, network configuring, mapping and data visualization, and web development. 
-        
-        
-        Many of us are in the process of learning these skills, so if these skills are new to you, you'll be trained in a collaborative environment. If you're experienced, we welcome your expertise and training support.
+        Volunteer for installs with PCW, which includes installing equipment in homes and on rooftops throughout Philadelphia and attending in-person trainings in Norris Square.
         
         
         ## Here are some of the skill areas that are relevant to our work:
 
         * Installation: accessing rooftops, climbing a ladder, drilling into brick, securing cables
 
-        * Hardware & Cabling: terminating & testing CAT5e cable, mounting equipment on masonry
+        * Hardware and Cabling: terminating and testing CAT5e cable, mounting equipment on masonry
+        "
+    right:
+        title: "Tech"
+        text: "
+        Volunteer for technical work with PCW, which includes network configuring, mapping and data visualization, and web development.
+        
+        
+        ## Here are some of the skill areas that are relevant to our work:
 
         * Networking: network design, security, protocols, hardware, mesh, Linux/UNIX
         
         * Software Development
 
-        * GIS & Mapping, Data Visualization, Data Science
+        * GIS and Mapping, Data Visualization, Data Science
 
-        * UX/UI, Graphic Design
-        
+        * UX/UI
+
         * Technical Documentation
         "
-    right:
+  - template: text-lr
+    left:
         title: "Outreach"
         text: "
-        Volunteer to do outreach work with PCW, which includes participating in community events, canvassing and flyering, marketing and graphic design, and more. If you are a Spanish speaker, we welcome your support with translations and community engagement.
-
-
-        Volunteers who participate in PCW's outreach are also invited to join installations, which are a great opportunity to learn more about PCW's work, engage with community members who open their homes and spaces to us, and conduct outreach post-install.
+        Volunteer to do outreach work with PCW, which includes participating in community events, canvassing and flyering, and more. If you are a Spanish speaker, we welcome your support with translations and community engagement.
         
         
         ## Here are some of the skill areas that are relevant to our work:
@@ -58,53 +47,54 @@ If you’re interested in getting involved, please fill out our [Volunteer Sign-
         * Canvassing and Flyering
 
         * Events: tabling, planning and management
-    
+        "
+    right:
+        title: "Communications"
+        text: "
+        Volunteer for communications work with PCW, which includes content creation, marketing and graphic design, and research.
+        
+        
+        ## Here are some of the skill areas that are relevant to our work:
+
         * Marketing and Social Media
         
         * Graphic Design: posters, postcards, fliers, merch, t-shirts
         
         * Documentation: photo, video, and text
         
-        * Research & Education Training
+        * Research and Education Training
         "
+  - template: call-to-action-photo-right
+    class: bg-light-gray
+    title: "How to Join"
+    text: "New volunteers start at our monthly onboarding meeting, held online on the first Monday of each month at 5:30 pm. Fill out our [Volunteer Interest Form](https://tally.so/r/w2ODaj) and we'll email you the details for the next one. After the meeting, you'll sign our volunteer waiver and start with a first task or in-person shift.
+
+
+If you can't make a Monday evening, tell us on the form and we'll try to find another time.
+
+
+**What we ask of you:** Come to an onboarding meeting, read our [Code of Conduct](/code-of-conduct/), and sign our volunteer waiver before your first install or event.
+
+
+**Who we bring on first:** People who live or work in Norris Square, Fairhill or Kensington, Spanish speakers, and people whose skills match work we need help with now."
+    photo: "/images/web updates/hart-lane-volunteers.jpg"
+    photo_alt_text: "Volunteers in PCW shirts working on a rowhome roof beside an access point on a tripod mount, with the neighborhood behind them."
+    button: 
+      button_text: "Volunteer Interest Form"
+      button_href: "https://tally.so/r/w2ODaj"
+    # no_button_arrow: "true"
+
+  - template: markdown
+    url: volunteer-what-we-do.md
+    class: |
+      center cf ph3 ph4-ns mw7 nested-copy-line-height lh-copy f3 nested-links nested-img near-black
+
   - template: eventcalendar
     heading: "Upcoming Events"
     text: "See our calendar to get an idea of upcoming in-person volunteer events and opportunities! Most of our installs are coordinated on Thursdays or Fridays, and we aim to host Volunteer Saturday Sessions 1-2 times per month."
 ---
 
-We love volunteers! Use your skills (whatever they are!) to give back to the Philadelphia community and support internet access for all. In-person and remote volunteer opportunities are available — we welcome you to get involved in whatever capacity makes sense for you.
+Volunteers help PCW build and sustain internet access in Philadelphia. We formed as a grassroots, volunteer-led coalition. Many of us are learning as we go, so if the work is new to you, you'll be trained in a collaborative environment. If you're experienced, we welcome your expertise and training support.
 
 
-If you want to support our work but aren't able to volunteer at the moment, check out our [Support page](/support) for other ways to help.
-
-
-## What We Do
-
-### Install Wi-Fi
-
-PCW builds our Wi-Fi network by finding individuals or organizations who agree to "host" our network equipment on their buildings (often rooftops). Our wireless ISP partner, PhillyWisper, helps us set up "hubs" that draw internet connectivity to a fixed location, and we use those hubs to share internet across spaces to cabled and wireless access points. One hub can support many "mesh node" installations consisting of access points, ethernet cable, and connection to a router, which PCW does without needing PhillyWisper.
-
-Installations often involve some sort of basic labor (climbing a ladder, drilling, carrying equipment) and problem solving related to connecting to a power source via ethernet cable. Devices that are installed are adopted into our mesh network, Philly Community Wireless.
-
-### Community Outreach
-
-We attend local events, usually by tabling with PCW swag and sign-up forms. We have also given a variety of presentations (informal to formal in front of national audiences) about PCW and the importance of an alternative model of internet in order to more effectively bridge the digital divide.
-
-An important part of our community outreach efforts is to increase awareness about our network and increase adoption rates. Our current strategy around awareness raising is to put up flyers and canvass in neighborhoods where we have already built our network infrastructure.
-
-We also connect with like-minded organizations where possible, often leading to discussions on how we can mutually support each other's work.
-
-More recently we started offering tours to those interested in learning more about how we work.
-
-### Digital Resource Referrals and Help
-
-We partner with other local organizations focused on digital equity to connect community members with the additional digital resources they need beyond access to the internet. For example, we recently worked with PCs for People to provide no-cost devices to 100 residents in an area where we also installed Wi-Fi.
-
-In addition, we do our best to stay up-to-date on information about discount internet programs and digital equity resources for community members that are both within and not within our current installation capacity.
-
-### Internet Advising
-
-We are beginning to expand our services into consulting and advising. We're able to help organizations and individuals improve their own Wi-Fi network (i.e., in a situation where we don't provide the backend, we can still help recommend indoor equipment to purchase and help configure and cable this equipment) and review internet bills, helping people understand what they're being charged for and how they may be able to lower their rates.
-
-
-For guides to our network installations, please see our [Docs](https://docs.phillycommunitywireless.org/).
+If you want to help now, you can donate or join our newsletter on our [Support page](/support).
