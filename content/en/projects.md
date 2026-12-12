@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 layout: single
 title: "Projects on Our Network"
 description: "Air monitors, solar power, a weather station, an augmented reality installation and a Wi-Fi town hall: projects that run on Philly Community Wireless's free public network."

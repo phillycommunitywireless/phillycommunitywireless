@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 layout: single
 title: "Proyectos en nuestra red"
 description: "Monitores de aire, energía solar, una estación meteorológica, una instalación de realidad aumentada y una asamblea comunitaria sobre el Wi-Fi: proyectos que funcionan en la red pública y gratuita de Philly Community Wireless."
