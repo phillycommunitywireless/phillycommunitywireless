@@ -91,6 +91,39 @@ Which will render to...
 </a>
 ```
 
+### YouTube videos with `youtube`
+Overrides Hugo's built-in `youtube` shortcode: the video loads from youtube-nocookie.com and only when scrolled near (`loading="lazy"`). Used on the FAQ page.
+
+```html
+{{< youtube uoKe7zC3sFY >}}
+{{< youtube id="uoKe7zC3sFY" title="A title for screen readers" >}}
+```
+
+### Icons with `fa`
+Inserts one of the inline SVG icons from `themes/pcw-hugo-theme/layouts/partials/icon.html`. The icon name is the last parameter; a Font Awesome style prefix such as `fas` or `fab` is accepted and ignored.
+
+```html
+{{< fa envelope >}}
+{{< fa fab facebook >}}
+```
+
+### Logo grids inside page text with `logo-grid`
+Draws a grid of logo cards, in the same style as the Partners page, at that point in the page text. The items come from a named list under `logo_grids` in the page's front matter. Each item takes `name`, and optionally `link`, `img`, `rep` and `rep_title`; an item without `img` shows the name only. Used on the Fellowship page.
+
+```yaml
+logo_grids:
+  board:
+    - name: "Kensington Corridor Trust"
+      rep: "Name of the representative"
+      rep_title: "Their title"
+      link: "https://kctphilly.org/"
+      img: "/images/partners/kct.png"
+```
+
+```html
+{{< logo-grid "board" >}}
+```
+
 ## Partials
 
 ### `responsive-image`
