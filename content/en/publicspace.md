@@ -78,6 +78,14 @@ segments:
         class: "cubed-img br3 w-100"
         flex_basis: 33%
 
+      - photo: "/images/spaces/madison-st-garden.jpg"
+        photo_alt_text: "A hand-painted sign on a garden fence that reads Free WiFi Access, Connect to Philly Community Wireless, with a painted ramp in the grass behind it."
+        heading_1: "Madison St Garden"
+        subheading: "Garden"
+        description_text: "[Map](https://www.openstreetmap.org/?mlat=39.994776&mlon=-75.110102#map=18/39.994776/-75.110102)"
+        class: "cubed-img br3 w-100"
+        flex_basis: 33%
+
   - template: newsletter-verbose
     title: Stay in Touch
     subtitle: Sign up to stay up-to-date on Philly Community Wireless and digital resources in Philadelphia.
@@ -87,4 +95,4 @@ These parks and gardens have free public Wi-Fi from Philly Community Wireless. L
 
 Applicants to the [Public Internet Fellowship](/fellowship/) can propose projects in these spaces or in others.
 
-Our Wi-Fi also reaches [Harrowgate Park](https://www.openstreetmap.org/?mlat=39.999254&mlon=-75.106406#map=18/39.999254/-75.106406), [Madison St Garden](https://www.openstreetmap.org/?mlat=39.994776&mlon=-75.110102#map=18/39.994776/-75.110102) and the [Open Kitchen Sculpture Garden](https://www.openstreetmap.org/?mlat=39.984392&mlon=-75.136842#map=18/39.984392/-75.136842).
+Our Wi-Fi also reaches [Harrowgate Park](https://www.openstreetmap.org/?mlat=39.999254&mlon=-75.106406#map=18/39.999254/-75.106406) and the [Open Kitchen Sculpture Garden](https://www.openstreetmap.org/?mlat=39.984392&mlon=-75.136842#map=18/39.984392/-75.136842).
