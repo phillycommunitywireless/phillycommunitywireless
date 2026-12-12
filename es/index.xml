@@ -14,7 +14,7 @@
       
       <guid>https://phillycommunitywireless.org/es/fellowship/</guid>
       <description>Acerca de la beca Philly Community Wireless (PCW) opera una red Wi-Fi pública y gratuita, controlada por la comunidad, en los vecindarios de Norris Square, Fairhill y Kensington, en el norte de Filadelfia.
-Gracias al financiamiento del People&amp;rsquo;s Media Fund, un pequeño grupo de becarios serán acogidos individualmente por una organización vecinal que cuida un espacio público, y crearán e instalarán obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.</description>
+Gracias al financiamiento del People&amp;rsquo;s Media Fund, cada integrante de un pequeño grupo de becarios será acogido por una organización vecinal que cuida un espacio público, y creará e instalará obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.</description>
     </item>
     
     <item>
@@ -122,7 +122,7 @@ Nuestro patrocinador fiscal, Movement Alliance Project, es una organización sin
       <pubDate>Tue, 02 Apr 2024 00:00:00 +0000</pubDate>
       
       <guid>https://phillycommunitywireless.org/es/networkmap/</guid>
-      <description>Este mapa muestra el alcance y la estructura de nuestra red comunitaria. Los íconos del mapa muestran las capas de nuestra red inalámbrica, incluidos nuestros puntos de acceso WiFi, que transmiten Internet en espacios públicos y privados, así como los sitios altos donde nos conectamos a la red troncal (backhaul) de PhillyWisper, los radios punto a punto y los enrutadores que llevan Internet a los hogares. Otras funciones del mapa muestran las conexiones entre los dispositivos, una línea de tiempo para ver cómo ha crecido nuestra red a lo largo de los años y un mapa de calor.</description>
+      <description>Este mapa muestra el alcance y la estructura de nuestra red comunitaria. Los íconos del mapa muestran las capas de nuestra red inalámbrica, incluidos nuestros puntos de acceso Wi-Fi, que transmiten Internet en espacios públicos y privados, así como los sitios altos donde nos conectamos a la red troncal (backhaul) de PhillyWisper, los radios punto a punto y los enrutadores que llevan Internet a los hogares. Otras funciones del mapa muestran las conexiones entre los dispositivos, una línea de tiempo para ver cómo ha crecido nuestra red a lo largo de los años y un mapa de calor.</description>
     </item>
     
     <item>
@@ -238,7 +238,7 @@ En Philly Community Wireless Project, un proyecto patrocinado fiscalmente por el
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://phillycommunitywireless.org/es/volunteer/</guid>
-      <description>Los voluntarios ayudan a PCW a construir y mantener el acceso a Internet en Filadelfia. Nacimos como una coalición de base dirigida por voluntarios. Muchos de nosotros estamos aprendiendo sobre la marcha, así que, si el trabajo es nuevo para ti, te capacitaremos en un ambiente colaborativo. Si tienes experiencia, agradecemos tus conocimientos y tu apoyo con las capacitaciones.
+      <description>Los voluntarios ayudan a PCW a construir y mantener el acceso a Internet en Filadelfia. Muchos de nosotros estamos aprendiendo sobre la marcha, así que, si el trabajo es nuevo para ti, te capacitaremos en un ambiente colaborativo. Si tienes experiencia, agradecemos tus conocimientos y tu apoyo con las capacitaciones.
 Si quieres ayudar ahora, puedes hacer una donación o suscribirte a nuestro boletín en nuestra página de apoyo.</description>
     </item>
     
