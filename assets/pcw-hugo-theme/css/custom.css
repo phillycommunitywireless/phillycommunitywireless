@@ -634,8 +634,8 @@ footer {
 .pif-header {
   position: relative;
   overflow: hidden;
-  background-color: var(--dark-blue);
-  color: white;
+  background-color: var(--pale-pink);
+  color: var(--dark-blue);
 }
 .pif-signal {
   position: absolute;
@@ -651,13 +651,13 @@ footer {
 }
 .pif-kicker {
   margin: 0;
-  color: var(--lilac);
+  color: var(--dark-blue);
   font-size: 1rem;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
 .pif-header .pif-title {
-  color: white;
+  color: var(--dark-blue);
   margin: .5rem 0 1rem;
   font-size: clamp(2.25rem, 6vw, 3.75rem);
   line-height: 1.05;
@@ -668,54 +668,88 @@ footer {
   font-size: 1.25rem;
   line-height: 1.5;
 }
+.pif-call {
+  background-color: var(--pale-pink);
+  color: var(--dark-blue);
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.pif-call + .pif-call {
+  padding-bottom: 2rem;
+}
+.pif-call h2 {
+  display: inline-block;
+  padding: .25rem .75rem;
+  border-radius: .5rem;
+  background-color: var(--yellow);
+  color: var(--dark-blue);
+}
 .pif-tracks {
   display: grid;
   gap: 1.5rem;
   margin: 1.5rem 0 3rem;
 }
 .pif-tracks p {
+  background-color: var(--near-white);
+  border-top: dotted .375rem var(--lilac);
   margin: 0;
+  padding: 1.5rem 1.25rem;
+}
+.pif-tracks p > strong:first-child {
+  color: var(--dark-blue);
 }
 @media (min-width: 40em) {
   .pif-tracks {
     grid-template-columns: 1fr 1fr;
-    gap: 2.5rem;
+  }
+}
+@media (min-width: 30em) {
+  .pif-tracks p {
+    padding: 2rem;
   }
 }
 .pif-body .partner-section {
-  align-items: center;
-  gap: 1.5rem 2.5rem;
-  margin: 1.5rem 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  margin: 1.5rem 0 3rem;
 }
 .pif-body .partner-card {
-  flex: 0 0 180px;
+  background-color: var(--near-white);
+  justify-content: flex-start;
+  margin: 0;
   max-width: none;
+  padding: 1rem .75rem 1.25rem;
 }
-.pif-body a[href^="mailto:"] {
+.pif-body a[href^="mailto:"],
+.pif-involved a[href^="mailto:"] {
   white-space: nowrap;
 }
 .pif-body .partner-card img {
-  width: 180px;
-  height: 84px;
+  background-color: white;
+  box-sizing: border-box;
+  height: 6.5rem;
   object-fit: contain;
+  padding: .75rem;
+  width: 100%;
 }
 .pif-body .partner-logo-blank {
   height: 6.5rem;
   width: 100%;
 }
 .pif-body .partner-desc {
-  max-width: 180px;
   text-align: center;
 }
 .pif-body .partner-desc p {
   margin: .5rem 0 0;
-  font-size: .875rem;
+  font-size: 1.125rem;
   line-height: 1.3;
   font-weight: 600;
   color: var(--dark-blue);
 }
 .pif-body .partner-desc p.partner-rep {
-  margin-top: .2rem;
+  font-size: 1rem;
+  margin-top: .25rem;
   font-weight: 400;
 }
 
