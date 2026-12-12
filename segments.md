@@ -188,7 +188,7 @@ Shows a catalog of images. Originally used to display the merch catalog, but mad
         description_text: Our embroidered 6-panel PCW hat in vintage wash is perfect for a relaxed wear. Made from 100% cotton twill, with an adjustable leather strap.
         button_text: Purchase 
         button_href: "https://buy.stripe.com/5kQ3co8Jz6YD3i25zm5c409"
-        flex_basis: 33% # Width of each card on wide screens; every page so far uses 33%
+        flex_basis: 33% # Required: width of each card on wide screens; every page so far uses 33%
 
 
       # ...add sections as needed for the amount of items in the catalog
@@ -330,7 +330,7 @@ Press highlights in a grid, three to a row on wide screens, each with a photo, a
       - photo: "/images/nsnp_antenna.jpg"
         photo_alt_text: "A PCW antenna at Norris Square Neighborhood Project"
         quote: "Why would [the internet] be restricted by four walls?"
-        attribution: "Leanne Przybylowski, in *Billy Penn*"
+        attribution: "Name of the person quoted, in *Billy Penn*"
         outlet: "Billy Penn"
         headline: "Organization pulls Kensington community together by spreading wi-fi outdoors"
         href: "https://billypenn.com/2025/07/02/philly-community-wireless-outdoor-wifi-importance/"
@@ -340,7 +340,7 @@ Press highlights in a grid, three to a row on wide screens, each with a photo, a
     class: Classes for the section (default bg-pcw-dark-blue)
 ```
 
-`photo`, `attribution` and `date` are optional; `quote` and `attribution` take markdown.
+`title`, `photo`, `attribution` and `date` are optional; `quote` and `attribution` take markdown.
 
 
 #### `resource-list`
@@ -372,16 +372,16 @@ A vertical history timeline read from a data file in `data/`. Used on the Our St
 
 ```yaml
   - template: timeline
+    data: timeline # data/timeline.yaml, a list of entries, oldest first (the default)
+    # Optional
     title: Our History
     text: "A timeline of Philly Community Wireless activities, milestones, and accomplishments."
     image: /images/timeline/title-norris-square-sign.jpg
     alt: "Alt text for the intro image"
-    data: timeline # data/timeline.yaml, a list of entries, oldest first
     legend:
       history: "History"
       install: "Installs"
       event: "Events"
-    # Optional
     class: Classes for the section
 ```
 
@@ -390,9 +390,9 @@ Each entry in the data file:
 ```yaml
 - date: "2021-10-14"
   headline: "PCW Install"
-  group: install # history, install or event; sets the marker colour
   text: "Markdown text"
   # Optional
+  group: install # history (the default), install or event; sets the marker colour
   display_date: "Fall 2021" # Shown in place of the date
   image: "/images/timeline/2021-10-pcw-install.jpg"
   alt: "Alt text for the image"
