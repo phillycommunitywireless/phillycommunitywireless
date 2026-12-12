@@ -57,7 +57,7 @@ Al igual que muchos sitios web y aplicaciones, utilizamos "cookies", que son peq
 
 ***Exclusión voluntaria de cookies.***
 
-Puede configurar su navegador o dispositivo para que rechace todas las cookies o para que le indique cuándo se envía una cookie. Si elimina sus cookies, si opta por no aceptar cookies o si configura su navegador o dispositivo para que rechace estas tecnologías, es posible que algunos Servicios no funcionen correctamente. Actualmente, nuestros Servicios no cambian su funcionamiento al detectar una señal de "No Rastrear" ([Do Not Track](https://www.consumer.ftc.gov/articles/0042-online-tracking)) u otra señal similar.
+Puede configurar su navegador o dispositivo para que rechace todas las cookies o para que le indique cuándo se envía una cookie. Si elimina sus cookies, si opta por no aceptar cookies o si configura su navegador o dispositivo para que rechace estas tecnologías, es posible que algunos Servicios no funcionen correctamente. Actualmente, nuestros Servicios no cambian su funcionamiento al detectar una señal de "No Rastrear" (Do Not Track) u otra señal similar.
 
 ***Análisis en línea***
 
@@ -141,7 +141,7 @@ Si desea minimizar la información que recopilan las cookies o las balizas web, 
 
 Algunos dispositivos y navegadores admiten la función "No rastrear" ("Do Not Track" o DNT), una preferencia de privacidad que usted puede configurar en ciertos navegadores y que tiene como objetivo indicar a los sitios web y servicios que no desea que se realice un seguimiento de su actividad en los distintos sitios web o servicios en línea que visita.
 
-Tenga en cuenta que no podemos controlar cómo responden a las señales de "Do Not Track" los sitios web o servicios en línea de terceros que usted visita a través de nuestro sitio web. Consulte las políticas de privacidad de esos terceros para obtener información sobre sus prácticas de privacidad. Actualmente, nuestros Servicios no cambian su forma de funcionar al detectar una señal No rastrear ([Do Not Track](https://www.consumer.ftc.gov/articles/0042-online-tracking)) u otra señal similar.
+Tenga en cuenta que no podemos controlar cómo responden a las señales de "Do Not Track" los sitios web o servicios en línea de terceros que usted visita a través de nuestro sitio web. Consulte las políticas de privacidad de esos terceros para obtener información sobre sus prácticas de privacidad. Actualmente, nuestros Servicios no cambian su forma de funcionar al detectar una señal No rastrear (Do Not Track) u otra señal similar.
 
 ## 8.  SITIOS WEB Y APLICACIONES DE TERCEROS {#2jxsxqh}
 
