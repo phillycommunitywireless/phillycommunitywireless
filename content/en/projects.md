@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 layout: single
 title: "Projects on Our Network"
 description: "Air monitors, solar power, a weather station, an augmented reality installation and a Wi-Fi town hall: projects that run on Philly Community Wireless's free public network."
@@ -9,7 +9,7 @@ segments:
     images:
       - image: "/images/Air-Monitor-WKM.jpg"
         alt: "An aerial view of a white circular device with stickers saying Purple Air and Philly Community Wireless attached to a house"
-        text: "**Air monitoring.** A live air-quality sensor mounted in community gardens across the urban sprawl is a local environmental journalism and citizen science project rendered in physical space."
+        text: "**Air monitoring.** Since 2023, we have installed over a dozen air monitors in the North Philadelphia neighborhoods of Norris Square, Fairhill, and Kensington at several install sites around our network to provide real-time air monitoring."
         button:
           button_text: "Air Monitoring"
           button_href: "/airmonitor"
@@ -18,8 +18,8 @@ segments:
         alt: "A small solar panel mounted on a corrugated metal roof."
         text: "**Solar power.** Holobiont Lab's Solar Mesh Node (a self-contained solar powered set-up) used to power a Wi-Fi access point at NSNP's Villa Africana Colobó Garden."
 
-      - image: "/images/antenna_detail2.jpg"
-        alt: "A garden shed in Norris Square Neighborhood Project's Las Parcelas garden with a small antenna on its roof, pointed toward a tower in the distance."
+      - image: "/images/projects/nsnp-weather-station.jpg"
+        alt: "A white weather station sensor mounted on a pole beside a PCW access point on a flat roof, with bare trees behind it."
         text: "**A weather station at the Norris Square gardens.** We continue to explore emerging sensor technologies, like weather stations."
         button:
           button_text: "NSNP Gardens"
@@ -34,12 +34,12 @@ segments:
 
       - image: "/images/timeline/2022-09-wi-fi-town-hall.jpg"
         alt: "Neighbors seated around tables under a shade sail in a community garden."
-        text: "**A Wi-Fi town hall at Iglesias Garden.** PCW's first in-person Wi-Fi Town Hall hosted at Iglesias Gardens! We've witnessed César Andreu Iglesias Community Garden utilize our public network during screenings and workshops to organize around protecting community-stewarded land from development, eventually leading to the creation of the Philadelphia Land Stewards Union."
+        text: "**A Wi-Fi town hall at Iglesias Gardens.** PCW's first in-person Wi-Fi Town Hall hosted at Iglesias Gardens! We've witnessed César Andreu Iglesias Community Garden utilize our public network during screenings and workshops to organize around protecting community-stewarded land from development, eventually leading to the creation of the Philadelphia Land Stewards Union."
         button:
           button_text: "Land Stewards Union"
           button_href: "https://iglesiasgardens.com/philadelphia-land-stewards-union/"
 ---
 
-The Fellowship will serve to show how the internet is not only a resource we access in private isolation, but rather can offer new, interactive ways to bring people together in physical, public spaces.
+The [Public Internet Fellowship](/fellowship) invites local artists, technologists, and residents to use our network as a platform for community media. The Fellowship will serve to show how the internet is not only a resource we access in private isolation, but rather can offer new, interactive ways to bring people together in physical, public spaces.
 
-See the [Public Internet Fellowship](/fellowship/), the [parks and gardens that already have our free Wi-Fi](/publicspace/), our [air monitoring](/airmonitor/) and the [network map](/networkmap/).
+See the [parks and gardens that already have our free Wi-Fi](/publicspace/), our [air monitoring](/airmonitor/) and the [network map](/networkmap/).
