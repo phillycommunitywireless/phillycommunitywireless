@@ -118,7 +118,7 @@ segments:
 
   # Image
   - template: image
-    src: "/images/nkcdc-drone.jpg"
-    alt: Birds-eye image of three people setting up equipment on a building roof, with the neighborhood in the background.
+    src: "/images/web updates/somerset-pw.jpg"
+    alt: Three people setting up a Wi-Fi antenna on a flat roof, with the neighborhood and the city skyline behind them.
     class: display-img-bottom-center
 ---

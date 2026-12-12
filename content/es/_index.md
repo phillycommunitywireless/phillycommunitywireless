@@ -118,7 +118,7 @@ segments:
 
   # Image
   - template: image
-    src: "/images/nkcdc-drone.jpg"
-    alt: Imagen aérea de tres personas instalando equipos en el techo de un edificio, con el barrio al fondo.
+    src: "/images/web updates/somerset-pw.jpg"
+    alt: Tres personas instalan una antena de Wi-Fi en un techo plano, con el barrio y el horizonte de la ciudad al fondo.
     class: display-img-bottom-center
 ---

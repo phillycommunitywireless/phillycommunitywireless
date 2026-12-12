@@ -2,8 +2,8 @@
 layout: single
 title: Recursos
 description: "Recursos para ayudarte a obtener Internet asequible o gratuito, tomar clases de capacitación de alfabetización digital y mucho más en Filadelfia."
-header_photo: "/images/wifisign.jpg"
-header_alt: "Un letrero azul que dice Free Wifi Available at Norris Square Park, colocado en el césped junto a un pilar cubierto de mosaicos, con árboles sin hojas y un cielo azul al fondo."
+header_photo: "/images/hero3.jpg"
+header_alt: "Una antena de Wi-Fi montada en un tubo en un techo, con los techos de Filadelfia y el horizonte de la ciudad al fondo al atardecer."
 header_class: "opos-70p"
 segments:
 
