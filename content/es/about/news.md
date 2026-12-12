@@ -3,7 +3,7 @@ date: 2023-10-18
 title: "Novedades"
 description: "Cobertura de prensa sobre Philly Community Wireless y el Internet controlado por la comunidad en Filadelfia."
 layout: "people/people"
-segments:
+segments_top:
   - template: featured-news
     title: "Destacados"
     stories:
@@ -34,7 +34,8 @@ segments:
         href: "https://technical.ly/2022/01/12/philly-community-wireless-phillywisper-mesh-wifi/"
         date: "12 de enero de 2022"
         
-  # newsletter 
+  # newsletter
+segments:
   - template: newsletter-verbose
     title: Mantente en contacto
     subtitle: Suscríbete para mantenerte al día sobre Philly Community Wireless y los recursos digitales en Filadelfia.
