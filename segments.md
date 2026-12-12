@@ -216,6 +216,24 @@ This was done so that the newsletter embed itself can be left in other pages wit
 ![a screenshot of the newsletter-verbose element on a website](./assets/readme/newsletter.png)
 
 
+#### `featured-news`
+Up to three press highlights side by side, each with a photo, a pull quote, who said it, and a link to the story. Used on the News page. Light gray background by default.
+```yml
+  - template: featured-news
+    title: "Featured Highlights"
+    stories:
+      - photo: "/images/nsnp_antenna.jpg"
+        photo_alt_text: "A PCW antenna at Norris Square Neighborhood Project"
+        quote: "Why would [the internet] be restricted by four walls?"
+        attribution: "Leanne Przybylowski, in *Billy Penn*"
+        outlet: "Billy Penn"
+        headline: "The story's headline"
+        href: "https://example.com/story"
+        date: "7/2/2025"
+    # Optional
+    class: Classes for the section (default bg-light-gray)
+```
+
 #### `photo-list-with-text`
 
 A list of photos with text 
