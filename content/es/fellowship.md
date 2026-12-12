@@ -55,6 +55,8 @@ Philly Community Wireless (PCW) opera una red Wi-Fi pública y gratuita, control
 
 Gracias al financiamiento del People's Media Fund, un pequeño grupo de becarios serán acogidos individualmente por una organización vecinal que cuida un espacio público, y crearán e instalarán obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.
 
+Consulta los [parques y jardines que ya tienen nuestro Wi-Fi gratis](/es/publicspace/).
+
 <div class="pif-tracks">
 
 **Los proyectos prácticos** son proyectos de información cívica diseñados para el uso cotidiano en los vecindarios, como pantallas de llegada de autobuses o alertas de calidad del aire.
