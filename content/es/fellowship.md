@@ -75,7 +75,7 @@ La beca está guiada por un consejo asesor de organizaciones comunitarias que cu
 
 Los interesados que tengan preguntas sobre los requisitos de elegibilidad pueden contactarnos en [info@phillycommunitywireless.org](mailto:info@phillycommunitywireless.org).
 
-Invitamos a los patrocinadores interesados a ponerse en contacto con nosotros. El apoyo adicional se destina directamente a aumentar el número de becarios, a ofrecer estipendios más elevados y a brindar un mayor apoyo técnico a los proyectos.
+Invitamos a los patrocinadores interesados a ponerse en contacto con nosotros. Su apoyo ayuda a sostener y hacer crecer la beca en los próximos años.
 
 ## Patrocinadores
 

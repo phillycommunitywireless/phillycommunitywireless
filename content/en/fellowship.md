@@ -97,7 +97,7 @@ Michael Gonzalo Moran is a board member and gardener at the César Andreu Iglesi
 
 Interested applicants with inquiries about eligibility can reach us at [info@phillycommunitywireless.org](mailto:info@phillycommunitywireless.org).
 
-We welcome sponsors to reach out with interest. Additional support goes directly to more fellows, larger stipends, and deeper technical support for the projects.
+We welcome sponsors to reach out with interest. Support helps sustain and grow the fellowship in the coming years.
 
 ## Funders
 
