@@ -49,9 +49,7 @@ The Advisory Board will decide the mix of practical and creative projects based 
 
 ## What we provide
 
-We aim to invite three fellows this Fellowship year.
-
-- Stipend of $10,000 for the fellow’s labor, plus additional funds for materials necessary to complete the project.
+- Up to $10,000 a project for the fellow’s labor and the materials necessary to complete the project.
 - Connection to a community partner organization that will host or co-host the installation.
 - Free public Wi-Fi at the installation site.
 - Technical support during installation, including hardware selection, mounting, weatherproofing, and electrical or solar power where needed.
