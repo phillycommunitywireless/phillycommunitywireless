@@ -5,7 +5,7 @@
 
 {{ define "main" }}
 <!-- Title-only header for pages with no body copy; opt in with show_title in front matter. -->
-{{ if and .Params.show_title (not .Content) }}
+{{ if or (and .Params.show_title (not .Content)) .Params.segments_top }}
 <div class="flex-l flex-column mt2 mw8 center w-100">
   <article class="cf pt5-ns ph3 ph4-ns mw7 w-100 center">
     <header>
@@ -14,12 +14,16 @@
   </article>
 </div>
 {{ end }}
+<!-- segments_top: segments shown between the title and the body copy (the News highlights). -->
+{{ partial "segments.html" .Params.segments_top }}
 {{ if .Content }}
 <div class="flex-l flex-column mt2 mw8 center">
   <article class="center cf pv5-ns ph3 ph4-ns mw7">
+    {{ if not .Params.segments_top }}
     <header>
       <h1 class="f1">{{ .Title }}</h1>
     </header>
+    {{ end }}
     {{ if .Params.toc }}
     <div class="nested-list-reset f4 bb mb5 pb4">{{ .TableOfContents }}</div>
     {{ end }}

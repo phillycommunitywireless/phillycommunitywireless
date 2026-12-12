@@ -235,6 +235,8 @@ Up to three press highlights side by side, each with a photo, a pull quote, who 
     class: Classes for the section (default bg-light-gray)
 ```
 
+`title`, `photo`, `attribution` and `date` are optional; `quote` and `attribution` take markdown. On the News page it sits under `segments_top:` instead of `segments:`, so the `people/people` layout shows it between the page title and the list of coverage.
+
 #### `photo-list-with-text`
 
 A list of photos with text 
@@ -335,30 +337,6 @@ Contact form - displays an iframe with a Tally form embed.
 ```
 
 ![A screenshot of the contact form element on a website](/assets/readme/contact-form.png)
-
-
-#### `featured-news`
-
-Press highlights in a grid, three to a row on wide screens, each with a photo, a pull quote and a link to the story. Used on the News page.
-
-```yaml
-  - template: featured-news
-    title: "Featured Highlights"
-    stories:
-      - photo: "/images/nsnp_antenna.jpg"
-        photo_alt_text: "A PCW antenna at Norris Square Neighborhood Project"
-        quote: "Why would [the internet] be restricted by four walls?"
-        attribution: "Name of the person quoted, in *Billy Penn*"
-        outlet: "Billy Penn"
-        headline: "Organization pulls Kensington community together by spreading wi-fi outdoors"
-        href: "https://billypenn.com/2025/07/02/philly-community-wireless-outdoor-wifi-importance/"
-        date: "7/2/2025"
-      # ...add stories as needed
-    # Optional
-    class: Classes for the section (default bg-pcw-dark-blue)
-```
-
-`title`, `photo`, `attribution` and `date` are optional; `quote` and `attribution` take markdown.
 
 
 #### `resource-list`

@@ -77,10 +77,10 @@ segments:
             img_src: "/images/partners/wkm.png"
             img_alt: "West Kensington Ministry"
         - partner:
-            partner_name: "Cesar Andreu Iglesias Gardens"
+            partner_name: "César Andreu Iglesias Gardens"
             partner_link: "https://iglesiasgardens.com/"
             img_src: "/images/partners/caig.png"
-            img_alt: "Cesar Andreu Iglesias Gardens"
+            img_alt: "César Andreu Iglesias Gardens"
         - partner:
             partner_name: "Forman Arts Initiative"
             partner_link: "https://formanartsinitiative.org/"

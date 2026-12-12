@@ -3,7 +3,7 @@ date: 2023-10-18
 title: "In the News"
 description: "Press coverage of Philly Community Wireless and community-controlled internet in Philadelphia."
 layout: "people/people"
-segments:
+segments_top:
   - template: featured-news
     title: "Featured Highlights"
     stories:
@@ -33,8 +33,7 @@ segments:
         headline: "A group of Philly technologists are working on a free, community-based mesh Wi-Fi network"
         href: "https://technical.ly/2022/01/12/philly-community-wireless-phillywisper-mesh-wifi/"
         date: "1/12/2022"
-
-      
+segments:
   - template: newsletter-verbose
     title: Stay in Touch  
     subtitle: Sign up to stay up-to-date on Philly Community Wireless and digital resources in Philadelphia.  

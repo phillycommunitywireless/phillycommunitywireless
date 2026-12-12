@@ -11,4 +11,4 @@ segments:
       href: https://map.phillycommunitywireless.org/
 ---
 
-This map shows our community network's span and structure. Icons on the map show the layers of our wireless network, including our WiFi access points that broadcast internet in public and private spaces, as well as the high sites where we access PhillyWisper's backhaul, the point-to-point radios and the routers that bring internet to people's homes. Other features on the map show connections between devices, a timeline to see our network's growth over the years, and a heatmap.
+This map shows our community network's span and structure. Icons on the map show the layers of our wireless network, including our Wi-Fi access points that broadcast internet in public and private spaces, as well as the high sites where we access PhillyWisper's backhaul, the point-to-point radios and the routers that bring internet to people's homes. Other features on the map show connections between devices, a timeline to see our network's growth over the years, and a heatmap.

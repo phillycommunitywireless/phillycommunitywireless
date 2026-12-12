@@ -1,5 +1,6 @@
 ---
 title: "Volunteer with PCW"
+description: "Volunteers help PCW build and sustain internet access in Philadelphia."
 header_photo: /images/web updates/Group_Solar_HQ.jpg
 header_alt: "12 people sitting around a table indoors with laptops and tech equipment on the table."
 
@@ -71,7 +72,7 @@ If you can't make a Monday evening, tell us on the form and we'll try to find an
         
         * Marketing and Social Media
         
-        * Graphic Design: posters, postcards, fliers, merch, t-shirts
+        * Graphic Design: posters, postcards, flyers, merch, t-shirts
         
         * Documentation: photo, video, and text
         
@@ -87,7 +88,7 @@ If you can't make a Monday evening, tell us on the form and we'll try to find an
     text: "See our calendar to get an idea of upcoming in-person volunteer events and opportunities! Most of our installs are coordinated on Thursdays or Fridays, and we aim to host Volunteer Saturday Sessions 1-2 times per month."
 ---
 
-Volunteers help PCW build and sustain internet access in Philadelphia. We formed as a grassroots, volunteer-led coalition. Many of us are learning as we go, so if the work is new to you, you'll be trained in a collaborative environment. If you're experienced, we welcome your expertise and training support.
+Volunteers help PCW build and sustain internet access in Philadelphia. Many of us are learning as we go, so if the work is new to you, you'll be trained in a collaborative environment. If you're experienced, we welcome your expertise and training support.
 
 
 If you want to help now, you can donate or join our newsletter on our [Support page](/support).

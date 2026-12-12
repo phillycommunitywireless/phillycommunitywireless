@@ -455,7 +455,9 @@ img.opos-top {
   margin-bottom: 1em;
 }
 
-.funder-card img {
+.funder-card img,
+.funder-logo-space {
+  flex: 0 0 auto;
   width: 100px;
   height: 100px;
   object-fit: contain;

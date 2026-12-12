@@ -7,11 +7,14 @@
         {{- end -}}
 
         <div class="funder-section">
+            {{- /* A funder listed again for a later grant keeps its logo only on its first row. */}}
+            {{ $seen := slice }}
             {{ range $i, $funder := .sections }}
                 {{ with $funder }}
                     {{ $partial := (printf "segments/%s.html" "funder-card") }}
                     {{ if templates.Exists (printf "partials/%s" $partial) }}
-                        {{ partial $partial . }}
+                        {{ partial $partial (merge . (dict "repeat" (in $seen .img_src))) }}
+                        {{ $seen = $seen | append .img_src }}
                     {{ else }}
                         {{ warnf "There is no file named \"%s.html\" in the layouts/partials/segments directory." .template }}
                     {{ end }}

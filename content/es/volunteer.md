@@ -1,5 +1,6 @@
 ---
 title: "Hazte voluntario con PCW"
+description: "Los voluntarios ayudan a PCW a construir y mantener el acceso a Internet en Filadelfia."
 header_photo: /images/web updates/Group_Solar_HQ.jpg
 header_alt: "12 personas sentadas alrededor de una mesa en un espacio interior, con computadoras portátiles y equipo tecnológico sobre la mesa."
 
@@ -87,7 +88,7 @@ Si no puedes asistir un lunes por la noche, dínoslo en el formulario y tratarem
     text: "¡Consulta nuestro calendario para tener una idea de los próximos eventos y oportunidades de voluntariado presencial! La mayoría de nuestras instalaciones se coordinan los jueves o viernes, y buscamos organizar sesiones de voluntariado los sábados 1-2 veces al mes."
 ---
 
-Los voluntarios ayudan a PCW a construir y mantener el acceso a Internet en Filadelfia. Nacimos como una coalición de base dirigida por voluntarios. Muchos de nosotros estamos aprendiendo sobre la marcha, así que, si el trabajo es nuevo para ti, te capacitaremos en un ambiente colaborativo. Si tienes experiencia, agradecemos tus conocimientos y tu apoyo con las capacitaciones.
+Los voluntarios ayudan a PCW a construir y mantener el acceso a Internet en Filadelfia. Muchos de nosotros estamos aprendiendo sobre la marcha, así que, si el trabajo es nuevo para ti, te capacitaremos en un ambiente colaborativo. Si tienes experiencia, agradecemos tus conocimientos y tu apoyo con las capacitaciones.
 
 
 Si quieres ayudar ahora, puedes hacer una donación o suscribirte a nuestro boletín en nuestra [página de apoyo](/es/support/).

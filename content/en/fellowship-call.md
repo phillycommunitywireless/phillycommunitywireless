@@ -72,7 +72,7 @@ The Fellowship will involve:
 
 ## How to apply
 
-The application form will be linked at phillycommunitywireless.org/fellowship when applications open.
+The application form will be linked at [phillycommunitywireless.org/fellowship](/fellowship/) when applications open.
 
 The online form will ask these questions:
 
