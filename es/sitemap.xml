@@ -314,6 +314,18 @@
                 href="https://phillycommunitywireless.org/es/volunteer/"
                 />
   </url><url>
+    <loc>https://phillycommunitywireless.org/es/publicspace/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://phillycommunitywireless.org/publicspace/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://phillycommunitywireless.org/es/publicspace/"
+                />
+  </url><url>
     <loc>https://phillycommunitywireless.org/es/resources/</loc>
     <xhtml:link
                 rel="alternate"

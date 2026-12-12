@@ -278,6 +278,18 @@
                 href="https://phillycommunitywireless.org/getconnected/"
                 />
   </url><url>
+    <loc>https://phillycommunitywireless.org/publicspace/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://phillycommunitywireless.org/es/publicspace/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://phillycommunitywireless.org/publicspace/"
+                />
+  </url><url>
     <loc>https://phillycommunitywireless.org/code-of-conduct/</loc>
     <xhtml:link
                 rel="alternate"
