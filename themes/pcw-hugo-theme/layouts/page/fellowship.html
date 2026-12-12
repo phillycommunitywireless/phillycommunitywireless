@@ -8,6 +8,7 @@
     {{ with .Params.lead }}<p class="pif-lead">{{ . }}</p>{{ end }}
   </div>
 </section>
+{{ partial "segments.html" .Params.segments_top }}
 <div class="flex-l flex-column mt2 mw8 center">
   <article class="pif-body center cf pv5-ns ph3 ph4-ns mw7">
     <div class="nested-copy-line-height lh-copy f3 nested-links nested-img near-black">
@@ -15,4 +16,5 @@
     </div>
   </article>
 </div>
+{{ partial "segments.html" .Params.segments }}
 {{ end }}

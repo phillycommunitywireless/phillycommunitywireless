@@ -9,6 +9,9 @@
   --lilac: #d48aff;
   --dark-blue: #123248;
   --light-gray: #e6e6e6;
+  --pale-pink: #f0e3f0;
+  --yellow: #f2ff49;
+  --near-white: #f4f4f4;
 
   --primary: var(--blue);
 }
