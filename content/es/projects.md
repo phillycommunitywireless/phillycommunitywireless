@@ -42,4 +42,6 @@ segments:
 
 La [Beca de Internet Público](/es/fellowship) (Public Internet Fellowship) invita a artistas, tecnólogos y residentes locales a usar nuestra red como plataforma para medios comunitarios. La Beca mostrará que Internet no es solo un recurso al que accedemos en aislamiento privado, sino que puede ofrecer nuevas formas interactivas de reunir a las personas en espacios físicos y públicos.
 
+Alex Wermer-Colan, director ejecutivo, le dijo a *Billy Penn*: “I think there’s a whole range of tactical urbanisms that specifically are only possible if you have public Internet.” El artículo, [Philly residents take a DIY approach to solving quality of life issues](https://billypenn.com/2024/12/10/resident-provided-city-services-wifi-street-signs-displays/) (10 de diciembre de 2024), habla de nuestro Wi-Fi gratuito en Norris Square Park junto a otras soluciones que los propios vecinos crean en la ciudad, como un letrero casero que avisa a los pasajeros cuándo llega el próximo autobús.
+
 Mira los [parques y jardines que ya tienen nuestro Wi-Fi gratuito](/es/publicspace/), nuestro [monitoreo del aire](/es/airmonitor/) y el [mapa de la red](/es/networkmap/).
