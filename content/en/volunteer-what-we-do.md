@@ -19,8 +19,6 @@ We attend local events, usually by tabling with PCW swag and sign-up forms. We h
 
 An important part of our community outreach efforts is to increase awareness about our network and increase adoption rates. Our current strategy around awareness raising is to put up flyers and canvass in neighborhoods where we have already built our network infrastructure.
 
-We also connect with like-minded organizations where possible, often leading to discussions on how we can mutually support each other's work. More recently we started offering tours to those interested in learning more about how we work.
-
 ### Digital Resource Referrals and Help
 
 We partner with other local organizations focused on digital equity to connect community members with the additional digital resources they need beyond access to the internet. For example, we recently worked with PCs for People to provide no-cost devices to 100 residents in an area where we also installed Wi-Fi.

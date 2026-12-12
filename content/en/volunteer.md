@@ -4,66 +4,6 @@ header_photo: /images/web updates/Group_Solar_HQ.jpg
 header_alt: "12 people sitting around a table indoors with laptops and tech equipment on the table."
 
 segments: 
-  - template: text-lr
-    left:
-        title: "Installs"
-        text: "
-        Volunteer for installs with PCW, which includes installing equipment in homes and on rooftops throughout Philadelphia and attending in-person trainings in Norris Square.
-        
-        
-        ## Here are some of the skill areas that are relevant to our work:
-
-        * Installation: accessing rooftops, climbing a ladder, drilling into brick, securing cables
-
-        * Hardware and Cabling: terminating and testing CAT5e cable, mounting equipment on masonry
-        "
-    right:
-        title: "Tech"
-        text: "
-        Volunteer for technical work with PCW, which includes network configuring, mapping and data visualization, and web development.
-        
-        
-        ## Here are some of the skill areas that are relevant to our work:
-
-        * Networking: network design, security, protocols, hardware, mesh, Linux/UNIX
-        
-        * Software Development
-
-        * GIS and Mapping, Data Visualization, Data Science
-
-        * UX/UI
-
-        * Technical Documentation
-        "
-  - template: text-lr
-    left:
-        title: "Outreach"
-        text: "
-        Volunteer to do outreach work with PCW, which includes participating in community events, canvassing and flyering, and more. If you are a Spanish speaker, we welcome your support with translations and community engagement.
-        
-        
-        ## Here are some of the skill areas that are relevant to our work:
-        
-        * Canvassing and Flyering
-
-        * Events: tabling, planning and management
-        "
-    right:
-        title: "Communications"
-        text: "
-        Volunteer for communications work with PCW, which includes content creation, marketing and graphic design, and research.
-        
-        
-        ## Here are some of the skill areas that are relevant to our work:
-
-        * Marketing and Social Media
-        
-        * Graphic Design: posters, postcards, fliers, merch, t-shirts
-        
-        * Documentation: photo, video, and text
-        
-        * Research and Education Training
-        "
   - template: call-to-action-photo-right
     class: bg-light-gray
     title: "How to Join"
@@ -84,6 +24,59 @@ If you can't make a Monday evening, tell us on the form and we'll try to find an
       button_href: "https://tally.so/r/w2ODaj"
     # no_button_arrow: "true"
 
+  - template: text-lr
+    left:
+        title: "Installs"
+        text: "
+        Volunteer for installs with PCW, which includes installing equipment in homes and on rooftops throughout Philadelphia and attending in-person trainings in Norris Square.
+        
+        
+        * Installation: accessing rooftops, climbing a ladder, drilling into brick, securing cables
+
+        * Hardware and Cabling: terminating and testing CAT5e cable, mounting equipment on masonry
+        "
+    right:
+        title: "Tech"
+        text: "
+        Volunteer for technical work with PCW, which includes network configuring, mapping and data visualization, and web development.
+        
+        
+        * Networking: network design, security, protocols, hardware, mesh, Linux/UNIX
+        
+        * Software Development
+
+        * GIS and Mapping, Data Visualization, Data Science
+
+        * UX/UI
+
+        * Technical Documentation
+        "
+  - template: text-lr
+    left:
+        title: "Outreach"
+        text: "
+        Volunteer to do outreach work with PCW, which includes participating in community events, canvassing and flyering, and more. If you are a Spanish speaker, we welcome your support with translations and community engagement.
+        
+        
+        
+        * Canvassing and Flyering
+
+        * Events: tabling, planning and management
+        "
+    right:
+        title: "Communications"
+        text: "
+        Volunteer for communications work with PCW, which includes content creation, marketing and graphic design, and research.
+        
+        
+        * Marketing and Social Media
+        
+        * Graphic Design: posters, postcards, fliers, merch, t-shirts
+        
+        * Documentation: photo, video, and text
+        
+        * Research and Education Training
+        "
   - template: markdown
     url: volunteer-what-we-do.md
     class: |

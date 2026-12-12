@@ -92,10 +92,6 @@ Participamos en eventos locales, por lo general con una mesa informativa con art
 
 Una parte importante de nuestro trabajo de alcance comunitario es dar a conocer nuestra red y lograr que más personas la usen. Nuestra estrategia actual para darla a conocer es colocar volantes y hacer visitas puerta a puerta en los barrios donde ya hemos construido la infraestructura de nuestra red.
 
-Siempre que podemos, también nos acercamos a organizaciones afines, lo que a menudo da pie a conversaciones sobre cómo podemos apoyarnos mutuamente en nuestro trabajo.
-
-Hace poco comenzamos a ofrecer recorridos a quienes quieren saber más sobre cómo trabajamos.
-
 ### Referidos y ayuda con recursos digitales
 
 Colaboramos con otras organizaciones locales dedicadas a la equidad digital para conectar a los miembros de la comunidad con los recursos digitales adicionales que necesitan, más allá del acceso a Internet. Por ejemplo, hace poco trabajamos con PCs for People para entregar dispositivos sin costo a 100 residentes de una zona donde también instalamos Wi-Fi.
