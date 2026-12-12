@@ -35,7 +35,7 @@ segments:
           suffix: ", Kensington Community Resilience Fund, 2025"
         - img_alt: "Community Fund, Claneil Foundation"
           img_src: "/images/funders/claneil-logo.jpg"
-          link: "https://claneil.org/grantees/philly-community-wireless"
+          link: "https://claneil.org/grantee/philly-community-wireless/"
           link_text: "Community Fund"
           suffix: ", Claneil Foundation, 2025"
         - img_alt: "AARP Community Challenge Grant"

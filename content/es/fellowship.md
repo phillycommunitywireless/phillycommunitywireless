@@ -5,6 +5,8 @@ header_photo: "/images/nkcdc-drone.jpg"
 header_alt: "Vista aérea de casas en hilera y la línea del tren elevado en el norte de Filadelfia."
 kicker: "Un programa de Philly Community Wireless"
 lead: "La Beca de Internet Público (Public Internet Fellowship) invita a artistas, tecnólogos y residentes locales a usar nuestra red como plataforma para medios comunitarios."
+images:
+  - "/images/nkcdc-drone.jpg"
 title: "Beca de Internet Público"
 description: "La Beca de Internet Público (Public Internet Fellowship) invita a artistas, tecnólogos y residentes locales a crear medios comunitarios en la red Wi-Fi pública y gratuita de Philly Community Wireless en Norris Square, Fairhill y Kensington."
 logo_grids:
@@ -53,7 +55,7 @@ logo_grids:
 
 Philly Community Wireless (PCW) opera una red Wi-Fi pública y gratuita, controlada por la comunidad, en los vecindarios de Norris Square, Fairhill y Kensington, en el norte de Filadelfia.
 
-Gracias al financiamiento del People's Media Fund, un pequeño grupo de becarios serán acogidos individualmente por una organización vecinal que cuida un espacio público, y crearán e instalarán obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.
+Gracias al financiamiento del People's Media Fund, cada integrante de un pequeño grupo de becarios será acogido por una organización vecinal que cuida un espacio público, y creará e instalará obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.
 
 Consulta los [parques y jardines que ya tienen nuestro Wi-Fi gratis](/es/publicspace/).
 
@@ -69,7 +71,27 @@ Consulta los [parques y jardines que ya tienen nuestro Wi-Fi gratis](/es/publics
 
 La beca está guiada por un consejo asesor de organizaciones comunitarias que cuidan espacios públicos en Norris Square, Fairhill y Kensington. El consejo diseña la convocatoria abierta y los criterios de evaluación, revisa las solicitudes y elige a los becarios, y acoge las instalaciones y los eventos, así que quienes cuidan estos espacios deciden qué se construye en ellos.
 
+Las organizaciones con representantes en el Consejo Asesor son las siguientes:
+
 {{< logo-grid "board" >}}
+
+### Sobre los miembros del consejo
+
+Jasmin Vélez es una profesional e investigadora boricua criada en Puerto Rico y en Kensington. Aporta más de una década de trabajo en desarrollo comunitario y contra el desplazamiento en el norte de Filadelfia a la misión de KCT de mantener la tierra y las propiedades en manos de la comunidad.
+
+Abigail Torres Meléndez es profesional de las comunicaciones, cineasta documental y narradora comunitaria, nacida en Puerto Rico y criada en Filadelfia. También es cofundadora y directora ejecutiva de Somos Society, una organización sin fines de lucro dedicada a preservar y compartir la historia de la comunidad puertorriqueña de Filadelfia.
+
+Stasia Monteiro se unió a HACE en 2015, donde dirige iniciativas de participación comunitaria junto a residentes de Eastern North Philadelphia para mejorar la calidad de vida local. Stasia tiene más de 14 años de experiencia combinada en participación comunitaria, gestión de proyectos y educación.
+
+Desde 2020, Kerry Roeder trabaja en Historic Fair Hill, una organización comunitaria sin fines de lucro del norte de Filadelfia comprometida con la justicia ambiental, la alfabetización como liberación y la conexión comunitaria. Antes de su trabajo en Fairhill, Kerry pasó más de una década al servicio de estudiantes y familias en la ciudad de Nueva York como bibliotecaria escolar, maestra de inglés y administradora.
+
+Erikka Goslin, MSS, LSW, es la directora ejecutiva de Taller Puertorriqueño, la mayor organización de arte y cultura latina de Pensilvania, donde fue directora ejecutiva interina desde principios de 2024. Aporta más de 15 años de experiencia en el trabajo sin fines de lucro, el trabajo social y la participación comunitaria.
+
+Taussy Valcarcel es copresidenta del Philadelphia Land Stewards Union. Taussy es una residente puertorriqueña del norte de Filadelfia y activista por su comunidad.
+
+Tess Watts es gerente de comunicaciones en la New Kensington Community Development Corporation (NKCDC).
+
+Michael Gonzalo Moran es miembro de la junta directiva y jardinero del César Andreu Iglesias Community Garden en Kensington, un barrio del que forma parte desde hace más de 30 años.
 
 ## Participa
 
@@ -81,4 +103,4 @@ Invitamos a los patrocinadores interesados a ponerse en contacto con nosotros. S
 
 El programa piloto de la Beca de Internet Público cuenta con el apoyo financiero de [People's Media Fund](https://www.peoplesmediafund.org/), a través de su Future Fund. El financiamiento adicional en especie de la [William Penn Foundation](https://williampennfoundation.org/) y de la [Claneil Foundation](https://claneil.org/) ha hecho posible esta iniciativa.
 
-Ve todos los patrocinadores de PCW en nuestra [página de Patrocinadores](/es/about/funders/).
+Consulta todos los patrocinadores de PCW en nuestra [página de Patrocinadores](/es/about/funders/).

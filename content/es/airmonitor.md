@@ -33,7 +33,7 @@ Agradecemos el apoyo del Programa de Préstamo de Sensores de la Región 3 (Regi
 
 Actualmente, hay monitores de aire instalados por PCW en:
 
-* Cesar Andreú Iglesias Community Garden
+* César Andreu Iglesias Community Garden
 * GALAEI
 * HACE - Caribe Tower
 * HACE - Somerset Villas

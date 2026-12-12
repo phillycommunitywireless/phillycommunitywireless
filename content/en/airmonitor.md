@@ -33,7 +33,7 @@ We are grateful to receive support from the EPA's Region 3 Sensor Loan Program, 
 
 PCW-installed air monitors are presently at:
 
-* Cesar Andreú Iglesias Community Garden 
+* César Andreu Iglesias Community Garden 
 * GALAEI
 * HACE - Caribe Tower
 * HACE - Somerset Villas
