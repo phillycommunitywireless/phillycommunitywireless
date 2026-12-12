@@ -8,12 +8,12 @@ A section of markdown text.
 ```
 
 #### `heading`
-A simple full-width heading (`h1`).
+A simple full-width heading (`h2`).
 ```yml
 - template: heading
   text: The text to display in the heading.
   # Optional
-  class: Classes to add to the h1 element
+  class: Classes to add to the h2 element
 ```
 
 #### `divider`
@@ -54,8 +54,8 @@ A layout of up to 6 images
 #### `video`
 A full-width responsive embedded video.
 ```yml
-- template: image
-  src: Image source
+- template: video
+  src: Embed URL of the video, e.g. https://www.youtube-nocookie.com/embed/VIDEO_ID
   title: Title of the video (mandatory)
   # Optional
   class: Classes to add to the container element.
@@ -188,6 +188,7 @@ Shows a catalog of images. Originally used to display the merch catalog, but mad
         description_text: Our embroidered 6-panel PCW hat in vintage wash is perfect for a relaxed wear. Made from 100% cotton twill, with an adjustable leather strap.
         button_text: Purchase 
         button_href: "https://buy.stripe.com/5kQ3co8Jz6YD3i25zm5c409"
+        flex_basis: 33% # Required: width of each card on wide screens; every page so far uses 33%
 
 
       # ...add sections as needed for the amount of items in the catalog
@@ -316,6 +317,88 @@ Contact form - displays an iframe with a Tally form embed.
 ```
 
 ![A screenshot of the contact form element on a website](/assets/readme/contact-form.png)
+
+
+#### `featured-news`
+
+Press highlights in a grid, three to a row on wide screens, each with a photo, a pull quote and a link to the story. Used on the News page.
+
+```yaml
+  - template: featured-news
+    title: "Featured Highlights"
+    stories:
+      - photo: "/images/nsnp_antenna.jpg"
+        photo_alt_text: "A PCW antenna at Norris Square Neighborhood Project"
+        quote: "Why would [the internet] be restricted by four walls?"
+        attribution: "Name of the person quoted, in *Billy Penn*"
+        outlet: "Billy Penn"
+        headline: "Organization pulls Kensington community together by spreading wi-fi outdoors"
+        href: "https://billypenn.com/2025/07/02/philly-community-wireless-outdoor-wifi-importance/"
+        date: "7/2/2025"
+      # ...add stories as needed
+    # Optional
+    class: Classes for the section (default bg-pcw-dark-blue)
+```
+
+`title`, `photo`, `attribution` and `date` are optional; `quote` and `attribution` take markdown.
+
+
+#### `resource-list`
+
+A list of resource cards, each with a name, an optional category and languages line, and a list of labelled fields. Used on the Resources page.
+
+```yaml
+  - template: resource-list
+    resources:
+      - category: "Get Digital Resources"
+        name: "Digital Navigators"
+        languages: "Multilingual"
+        fields:
+          - label: "Description"
+            text: "Help with internet access, digital skills training and basic tech support."
+          - label: "Contact"
+            text: "Call [311](tel:311) to make an appointment."
+      # ...add resources as needed
+    # Optional
+    class: Classes for the section
+```
+
+`category` and `languages` are optional; each field's `text` takes markdown.
+
+
+#### `timeline`
+
+A vertical history timeline read from a data file in `data/`. Used on the Our Story page; the full list of options is in the comment at the top of `timeline.html`.
+
+```yaml
+  - template: timeline
+    data: timeline # data/timeline.yaml, a list of entries, oldest first (the default)
+    # Optional
+    title: Our History
+    text: "A timeline of Philly Community Wireless activities, milestones, and accomplishments."
+    image: /images/timeline/title-norris-square-sign.jpg
+    alt: "Alt text for the intro image"
+    legend:
+      history: "History"
+      install: "Installs"
+      event: "Events"
+    class: Classes for the section
+```
+
+Each entry in the data file:
+
+```yaml
+- date: "2021-10-14"
+  headline: "PCW Install"
+  text: "Markdown text"
+  # Optional
+  group: install # history (the default), install or event; sets the marker colour
+  display_date: "Fall 2021" # Shown in place of the date
+  image: "/images/timeline/2021-10-pcw-install.jpg"
+  alt: "Alt text for the image"
+  video: https://www.youtube-nocookie.com/embed/VIDEO_ID # In place of an image
+  video_title: Title of the video
+```
 
 
 #### Adding partner logos / new partners to Partners page

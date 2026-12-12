@@ -4,12 +4,17 @@
   {{- end -}}
 
   {{- $alt := cond (ne (.Get "alt") "") (.Get "alt") (.Get "caption" | markdownify | plainify) -}}
+  {{- $style := .Get "style" -}}
+  {{- $sizes := "100vw" -}}
+  {{- with .Get "height" }}{{ $style = printf "height: %vpx; %s" . $style }}{{ end -}}
+  {{- with .Get "width" }}{{ $style = printf "width: %vpx; %s" . $style }}{{ $sizes = printf "%vpx" . }}{{ end -}}
   {{- partial "responsive-image.html" (dict
     "src" (.Get "src")
     "alt" $alt
     "ctx" .Page
     "loading" (or (.Get "loading") "lazy")
-    "style" (.Get "style")
+    "style" $style
+    "sizes" $sizes
   ) -}}
   {{- if .Get "link" }}</a>{{ end -}}
   {{- if or (or (.Get "title") (.Get "caption")) (.Get "attr") -}}
