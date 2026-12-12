@@ -1,7 +1,7 @@
 {
 	"version": 3,
 	"file": "main.css",
-	"sourceRoot": "/github/workspace",
+	"sourceRoot": "/home/runner/work/phillycommunitywireless/phillycommunitywireless",
 	"sources": [
 		"pcw-hugo-theme/css/main.css"
 	],
