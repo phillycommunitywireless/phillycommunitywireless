@@ -15,7 +15,7 @@ segments:
       Si quieres inscribirte para recibir Wi-Fi gratis en tu hogar, organización comunitaria o espacio verde, usa nuestro [formulario de inscripción para anfitriones de la red](https://tally.so/r/mR8VM9).
 
 
-      Si te interesa hacer voluntariado con PCW, llena nuestro [formulario de inscripción para voluntarios](https://tally.so/r/w2ODaj).
+      Si te interesa hacer voluntariado con PCW, consulta nuestra [página de voluntariado](/es/volunteer) para ver cómo unirte.
 
 
       Para otras consultas, usa el formulario de abajo o déjanos un mensaje de voz al [(215) 316-5761](tel:+12153165761). También puedes escribirnos a info@phillycommunitywireless.org. Te responderemos lo antes posible. 
