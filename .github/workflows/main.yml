@@ -12,10 +12,13 @@ jobs:
     steps:
       - name: checkout
         uses: actions/checkout@v7
-      - name: build
-        uses: jakejarvis/hugo-build-action@v0.111.3
+      - name: setup hugo
+        uses: peaceiris/actions-hugo@v3
         with:
-          args: -d build
+          hugo-version: '0.111.3'
+          extended: true
+      - name: build
+        run: hugo -d build
       - name: deploy
         uses: JamesIves/github-pages-deploy-action@releases/v4
         # Only run the deploy step on master
