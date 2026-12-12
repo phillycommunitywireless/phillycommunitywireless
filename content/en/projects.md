@@ -25,9 +25,9 @@ segments:
           button_text: "NSNP Gardens"
           button_href: "https://www.myneighborhoodproject.org/our-gardens"
 
-      - image: "/images/spaces/villa-africana-colobo.jpg"
-        alt: "A Wi-Fi antenna on a pole beside a row of houses, under a clear blue sky."
-        text: "**Places of Power at Villa Africana Colobó Garden.** An augmented-reality installation that tells the intergenerational story of local Puerto Rican heritage, offering a counter-narrative to the gentrifying story increasingly being told about Norris Square."
+      - image: "/images/projects/colobo-huts.jpg"
+        alt: "A painted hut with a cone-shaped roof in Villa Africana Colobó Garden, with a woven mat on the mulch in front and trees behind."
+        text: "**Places of Power at Villa Africana Colobó Garden.** An augmented-reality installation that tells the intergenerational story of local Puerto Rican heritage, offering a counter-narrative to the gentrifying story increasingly being told about Norris Square. Photo: [Termite TV](https://termite.org/placesofpower/colobo/)."
         button:
           button_text: "Places of Power"
           button_href: "https://termite.org/mound/places-of-power/"

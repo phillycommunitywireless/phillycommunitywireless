@@ -25,9 +25,9 @@ segments:
           button_text: "Jardines de NSNP"
           button_href: "https://www.myneighborhoodproject.org/our-gardens"
 
-      - image: "/images/spaces/villa-africana-colobo.jpg"
-        alt: "Una antena Wi-Fi en un poste junto a una hilera de casas, bajo un cielo azul despejado."
-        text: "**Places of Power en el Villa Africana Colobó Garden.** Una instalación de realidad aumentada que cuenta la historia intergeneracional de la herencia puertorriqueña local, y ofrece una contranarrativa a la historia de gentrificación que se cuenta cada vez más sobre Norris Square."
+      - image: "/images/projects/colobo-huts.jpg"
+        alt: "Una choza pintada con techo cónico en el Villa Africana Colobó Garden, con una estera tejida sobre el mantillo y árboles detrás."
+        text: "**Places of Power en el Villa Africana Colobó Garden.** Una instalación de realidad aumentada que cuenta la historia intergeneracional de la herencia puertorriqueña local, y ofrece una contranarrativa a la historia de gentrificación que se cuenta cada vez más sobre Norris Square. Foto: [Termite TV](https://termite.org/placesofpower/colobo/)."
         button:
           button_text: "Places of Power"
           button_href: "https://termite.org/mound/places-of-power/"
