@@ -1,0 +1,20 @@
+<section class="cf center w-75-l w-100 pv4">
+    {{- with .title }}
+    <h2 class="tc f2 f1-ns ph3 mt0 mb4 color-pcw-dark-blue">{{ . }}</h2>
+    {{- end }}
+    <div class="flex flex-wrap items-stretch ph2">
+        {{- range $i, $card := .sections }}
+        <div class="w-100 w-50-m w-third-l pa2">
+            <div class="h-100 flex flex-column justify-between pa4 {{ cond (modBool $i 2) "bg-near-white" "bg-light-gray" }}">
+                <div>
+                    <h3 class="f3 mt0 mb2 color-pcw-dark-blue">{{ .title }}</h3>
+                    <p class="f5 lh-copy mt0">{{ .text | markdownify }}</p>
+                </div>
+                {{- with .link_href }}
+                <a href="{{ . }}" class="f5 b link color-pcw">{{ $card.link_text }} &rarr;</a>
+                {{- end }}
+            </div>
+        </div>
+        {{- end }}
+    </div>
+</section>
