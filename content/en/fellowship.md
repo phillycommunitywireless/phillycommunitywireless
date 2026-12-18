@@ -103,6 +103,6 @@ We welcome sponsors to reach out with interest. Support helps sustain and grow t
 
 Funding for the Public Internet Fellowship pilot is provided by the [People’s Media Fund](https://www.peoplesmediafund.org/), through its Future Fund. The Future Fund “supports organizations, collectives, and media makers with time-sensitive opportunities to strengthen community news and media in the Greater Philadelphia region during a time of growing uncertainty and rising fascism.” We’re proud to be piloting the Fellowship through the Future Fund, and we hope to see it grow in the years to come.
 
-Additional in-kind funding from the [William Penn Foundation](https://williampennfoundation.org/) and the [Claneil Foundation](https://claneil.org/) has made this initiative possible.
+Additional funding from the [William Penn Foundation](https://williampennfoundation.org/) and the [Claneil Foundation](https://claneil.org/) has made this initiative possible.
 
 See all of PCW's funders on our [Funders page](/about/funders/).

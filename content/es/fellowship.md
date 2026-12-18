@@ -53,7 +53,7 @@ logo_grids:
 
 ## Acerca de la beca
 
-Philly Community Wireless (PCW) opera una red Wi-Fi pública y gratuita, controlada por la comunidad, en los vecindarios de Norris Square, Fairhill y Kensington, en el norte de Filadelfia.
+Philly Community Wireless (PCW) opera una red Wi-Fi pública y gratuita, controlada por la comunidad, en Norris Square, Fairhill y Kensington. A través de la Beca de Internet Público, invitamos a artistas, tecnólogos y residentes locales a proponer nuevas formas de usar nuestra red como plataforma para medios comunitarios en espacios compartidos. La primera ronda es una breve expresión de interés, e invitaremos a una lista corta de personas a una segunda ronda para que cuenten más sobre lo que proponen. En esta etapa buscamos una amplia variedad de ideas, sin grandes barreras para presentar propuestas, pero las propuestas seleccionadas pasarán por un segundo proceso de solicitud y evaluación más riguroso.
 
 Gracias al financiamiento del People's Media Fund, cada integrante de un pequeño grupo de becarios será acogido por una organización vecinal que cuida un espacio público, y creará e instalará obras de arte interactivo, recursos ambientales y nuevas formas de narración digital comunitaria que reúnan a las personas en un espacio compartido y den voz a sus diversas perspectivas a través del acceso a Internet.
 
@@ -101,6 +101,8 @@ Invitamos a los patrocinadores interesados a ponerse en contacto con nosotros. S
 
 ## Patrocinadores
 
-El programa piloto de la Beca de Internet Público cuenta con el apoyo financiero de [People's Media Fund](https://www.peoplesmediafund.org/), a través de su Future Fund. El financiamiento adicional en especie de la [William Penn Foundation](https://williampennfoundation.org/) y de la [Claneil Foundation](https://claneil.org/) ha hecho posible esta iniciativa.
+El financiamiento del programa piloto de la Beca de Internet Público proviene de [People’s Media Fund](https://www.peoplesmediafund.org/), a través de su Future Fund. El Future Fund “apoya a organizaciones, colectivos y creadores de medios con oportunidades de carácter urgente para fortalecer las noticias y los medios comunitarios en la región del Gran Filadelfia durante un momento de creciente incertidumbre y auge del fascismo” (traducción nuestra). Nos enorgullece poner a prueba la beca a través del Future Fund, y esperamos verla crecer en los próximos años.
+
+El financiamiento adicional de la [William Penn Foundation](https://williampennfoundation.org/) y de la [Claneil Foundation](https://claneil.org/) ha hecho posible esta iniciativa.
 
 Consulta todos los patrocinadores de PCW en nuestra [página de Patrocinadores](/es/about/funders/).
