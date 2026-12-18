@@ -53,7 +53,7 @@ logo_grids:
 
 ## About the Fellowship
 
-Philly Community Wireless (PCW) operates a community-controlled, free public Wi-Fi network across Norris Square, Fairhill, and Kensington neighborhoods of North Philadelphia.
+Philly Community Wireless (PCW) operates a community-controlled, free, public Wi-Fi network in Norris Square, Fairhill, and Kensington. Through the Public Internet Fellowship, we invite local artists, technologists, and residents to propose new ways of using our network as a platform for community media in shared spaces. The first round is a short expression of interest, and we’ll invite a shortlist to a second round to say more about what they’re proposing. At this stage we are looking for a wide range of ideas without a high barrier to proposals, but those that are selected will go through a more rigorous secondary application and review process.
 
 Through funding from the People's Media Fund, a small cohort of fellows will each be hosted by a neighborhood organization that stewards a public space, and will create and install interactive art, environmental resources, and new forms of community digital storytelling that bring people together in a shared space and give voice to their diverse perspectives through access to the internet.
 
@@ -101,6 +101,8 @@ We welcome sponsors to reach out with interest. Support helps sustain and grow t
 
 ## Funders
 
-Funded support for the Public Internet Fellowship pilot is provided by [People's Media Fund](https://www.peoplesmediafund.org/) through its Future Fund. Additional in-kind funding from the [William Penn Foundation](https://williampennfoundation.org/) and the [Claneil Foundation](https://claneil.org/) has made this initiative possible.
+Funding for the Public Internet Fellowship pilot is provided by the [People’s Media Fund](https://www.peoplesmediafund.org/), through its Future Fund. The Future Fund “supports organizations, collectives, and media makers with time-sensitive opportunities to strengthen community news and media in the Greater Philadelphia region during a time of growing uncertainty and rising fascism.” We’re proud to be piloting the Fellowship through the Future Fund, and we hope to see it grow in the years to come.
+
+Additional funding from the [William Penn Foundation](https://williampennfoundation.org/) and the [Claneil Foundation](https://claneil.org/) has made this initiative possible.
 
 See all of PCW's funders on our [Funders page](/about/funders/).
