@@ -67,6 +67,8 @@ See the [parks and gardens that already have our free Wi-Fi](/publicspace/).
 
 </div>
 
+Executive Director Alex Wermer-Colan told *Billy Penn*: “I think there’s a whole range of tactical urbanisms that specifically are only possible if you have public Internet.” The story, [Philly residents take a DIY approach to solving quality of life issues](https://billypenn.com/2024/12/10/resident-provided-city-services-wifi-street-signs-displays/) (December 10, 2024), looks at our free Wi-Fi in Norris Square Park alongside other do-it-yourself fixes around the city, like a homemade sign that tells riders when the next bus is coming.
+
 ## Advisory Board
 
 The Fellowship is guided by an Advisory Board of community organizations that steward public spaces in Norris Square, Fairhill, and Kensington. The board shapes the open call and the review criteria, reads the applications and chooses the fellows, and hosts the fellows' installations and events, so that the people who steward these spaces decide what gets built in them.

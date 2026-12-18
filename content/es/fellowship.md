@@ -67,6 +67,8 @@ Consulta los [parques y jardines que ya tienen nuestro Wi-Fi gratis](/es/publics
 
 </div>
 
+Alex Wermer-Colan, director ejecutivo, le dijo a *Billy Penn*: “I think there’s a whole range of tactical urbanisms that specifically are only possible if you have public Internet.” El artículo, [Philly residents take a DIY approach to solving quality of life issues](https://billypenn.com/2024/12/10/resident-provided-city-services-wifi-street-signs-displays/) (10 de diciembre de 2024), habla de nuestro Wi-Fi gratuito en Norris Square Park junto a otras soluciones que los propios vecinos crean en la ciudad, como un letrero casero que avisa a los pasajeros cuándo llega el próximo autobús.
+
 ## Consejo Asesor
 
 La beca está guiada por un consejo asesor de organizaciones comunitarias que cuidan espacios públicos en Norris Square, Fairhill y Kensington. El consejo diseña la convocatoria abierta y los criterios de evaluación, revisa las solicitudes y elige a los becarios, y acoge las instalaciones y los eventos, así que quienes cuidan estos espacios deciden qué se construye en ellos.
