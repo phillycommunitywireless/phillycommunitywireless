@@ -89,7 +89,7 @@ Stasia Monteiro joined HACE in 2015, where they lead community engagement initia
 
 Since 2020, Kerry Roeder has worked at Historic Fair Hill, a community nonprofit in North Philly committed to environmental justice, literacy as liberation, and community connection. Prior to her work in Fairhill, Kerry spent more than a decade serving students and families in New York City as a school librarian, English teacher, and administrator.
 
-Erikka Goslin, MSS, LSW, is the Executive Director of Taller Puertorriqueño, Pennsylvania's largest Latino arts and culture organization, where she served as Interim Executive Director from early 2024. She brings over 15 years of experience in nonprofit work, social work, and community engagement.
+Erikka Goslin has served at Taller Puertorriqueño since 2021, becoming Executive Director in 2024. Throughout her tenure, she has strengthened the organization's commitment to catalyzing community development through arts and cultural resources—bridging the local neighborhood, the broader region, and the Puerto Rican and Latine diaspora. Grounded in a background in social work and a wide range of human services experience, she brings a deeply rooted dedication to arts education, cultural preservation, and social change in North Philadelphia's Fairhill neighborhood.
 
 Taussy Valcarcel is the co-chair of the Philadelphia Land Stewards Union. Taussy is a Puerto Rican resident of North Philadelphia and an activist for her community.
 
