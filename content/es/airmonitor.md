@@ -34,9 +34,12 @@ Agradecemos el apoyo del Programa de Préstamo de Sensores de la Región 3 (Regi
 Actualmente, hay monitores de aire instalados por PCW en:
 
 * César Andreu Iglesias Community Garden
+* Emerald Wildflower Garden
 * GALAEI
 * HACE - Caribe Tower
 * HACE - Somerset Villas
+* Harrowgate Park
+* Hart Lane Farm
 * Kensington Library
 * Lillian Marrero Library
 * Varios hogares de la comunidad de PCW

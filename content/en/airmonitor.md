@@ -34,9 +34,12 @@ We are grateful to receive support from the EPA's Region 3 Sensor Loan Program, 
 PCW-installed air monitors are presently at:
 
 * César Andreu Iglesias Community Garden 
+* Emerald Wildflower Garden
 * GALAEI
 * HACE - Caribe Tower
 * HACE - Somerset Villas
+* Harrowgate Park
+* Hart Lane Farm
 * Kensington Library
 * Lillian Marrero Library
 * Multiple Residential Homes of PCW's Community
