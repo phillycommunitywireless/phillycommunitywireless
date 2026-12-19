@@ -52,4 +52,6 @@ PCW-installed air monitors are presently at:
 
 ## Air Monitor Documentation
 
+We recently developed a solar-powered setup for PurpleAir monitors that can monitor air pollution in green spaces with no dedicated electricity.
+
 [Solar-Powered IoT Devices guide](https://docs.phillycommunitywireless.org/installations/green-tech/solar-iot-devices/)
