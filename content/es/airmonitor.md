@@ -52,4 +52,6 @@ Actualmente, hay monitores de aire instalados por PCW en:
 
 ## Documentación de los monitores de aire
 
+Recientemente desarrollamos un sistema de energía solar para monitores PurpleAir que permite monitorear la contaminación del aire en espacios verdes que no cuentan con electricidad propia.
+
 [Guía de dispositivos IoT solares](https://docs.phillycommunitywireless.org/es/installations/green-tech/solar-iot-devices/)
