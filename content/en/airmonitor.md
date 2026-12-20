@@ -3,11 +3,11 @@ date: 2023-09-12
 title: "Air Monitoring"
 ---
 
-## Act on Air: The Philly Air Monitor Project
+## The Philly Air Monitor Project
 
 Over a two-year partnership with the U.S. Environmental Protection Agency (EPA), through its Region 3 Sensor Loan Program, Philly Community Wireless has been working to deploy [PurpleAir monitors](https://www2.purpleair.com/) on our public network. We have also worked in different capacities with the Clean Air Council and a cluster of universities, including Temple University, Bryn Mawr College, Haverford College, the University of Pennsylvania, and Princeton University. Since 2023, we have installed over a dozen air monitors in the North Philadelphia neighborhoods of Norris Square, Fairhill, and Kensington  at several install sites around our network to provide real-time air monitoring. This gives the community another resource and contributes to environmental data collection on an area of Philadelphia that is often overlooked.
 
-PCW is well-positioned to install these devices in public and private locations near street-level, on a community wifi network with dedicated network monitoring to track the status of the air monitors and maintain their quality. By installing monitors across the surrounding area, we can measure air quality at a granular level, comparing air quality on streets and parks, gardens and rooftops. During the 2023 wildfire smoke events in the city and surrounding area, our air monitors registered drastic changes in air quality.
+PCW is well-positioned to install these devices in public and private locations near street-level, on a community wifi network with dedicated network monitoring to track the status of the air monitors and maintain their quality. By installing monitors across the surrounding area, we can measure air quality at a granular level, comparing air quality on streets and parks, gardens and rooftops. During the 2023 wildfire smoke events in the city and surrounding area, air monitors registered drastic changes in air quality.
 
 ## Measuring Air Quality
 
@@ -27,7 +27,7 @@ Real-time air quality data can be viewed on [PurpleAir's map](https://map.purple
 
 ## Working with the EPA and Our Partners
 
-We are grateful to receive support from the EPA's Region 3 Sensor Loan Program, as well as from such organizational partners as the Clean Air Council, Temple University's Geography and Urban Studies Program led by Prof. Christina Rosan, the University of Pennsylvania, and Haverford College. 
+We are grateful to receive support from the EPA's Region 3 Sensor Loan Program, as well as from such organizational partners as the Clean Air Council, Temple University's Geography and Urban Studies Program led by Prof. Christina Rosan, Bryn Mawr College, Haverford College, the University of Pennsylvania, and Princeton University. 
 
 ## Air Monitor Installations
 
