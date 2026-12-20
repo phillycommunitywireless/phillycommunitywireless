@@ -59,6 +59,8 @@ Through funding from the People's Media Fund, a small cohort of fellows will eac
 
 See the [parks and gardens that already have our free Wi-Fi](/publicspace/).
 
+PCW’s Public Internet Fellowship projects might range from location-based video calls and augmented reality art to outdoor movie screenings, projection mapping and interactive gaming, environmental sensors for air, heat, weather, soil, and solar power, data visualization dashboards, timelapse cameras, small-vendor payment systems, media broadcast stations, outdoor workspaces of all kinds, and whatever else the community decides is appropriate for their public internet spaces.
+
 <div class="pif-tracks">
 
 **Practical projects** include civic-information projects designed for everyday neighborhood use, like bus arrival displays or air-quality alerts.
@@ -66,6 +68,8 @@ See the [parks and gardens that already have our free Wi-Fi](/publicspace/).
 **Creative projects** include larger media installations, like outdoor light sculptures or augmented-reality neighborhood storytelling.
 
 </div>
+
+Executive Director Alex Wermer-Colan told *Billy Penn*: “I think there’s a whole range of tactical urbanisms that specifically are only possible if you have public Internet.” The story, [Philly residents take a DIY approach to solving quality of life issues](https://billypenn.com/2024/12/10/resident-provided-city-services-wifi-street-signs-displays/) (December 10, 2024), looks at our free Wi-Fi in Norris Square Park alongside other do-it-yourself fixes around the city, like a homemade sign that tells riders when the next bus is coming.
 
 ## Advisory Board
 
@@ -85,7 +89,7 @@ Stasia Monteiro joined HACE in 2015, where they lead community engagement initia
 
 Since 2020, Kerry Roeder has worked at Historic Fair Hill, a community nonprofit in North Philly committed to environmental justice, literacy as liberation, and community connection. Prior to her work in Fairhill, Kerry spent more than a decade serving students and families in New York City as a school librarian, English teacher, and administrator.
 
-Erikka Goslin, MSS, LSW, is the Executive Director of Taller Puertorriqueño, Pennsylvania's largest Latino arts and culture organization, where she served as Interim Executive Director from early 2024. She brings over 15 years of experience in nonprofit work, social work, and community engagement.
+Erikka Goslin has served at Taller Puertorriqueño since 2021, becoming Executive Director in 2024. Throughout her tenure, she has strengthened the organization's commitment to catalyzing community development through arts and cultural resources—bridging the local neighborhood, the broader region, and the Puerto Rican and Latine diaspora. Grounded in a background in social work and a wide range of human services experience, she brings a deeply rooted dedication to arts education, cultural preservation, and social change in North Philadelphia's Fairhill neighborhood.
 
 Taussy Valcarcel is the co-chair of the Philadelphia Land Stewards Union. Taussy is a Puerto Rican resident of North Philadelphia and an activist for her community.
 

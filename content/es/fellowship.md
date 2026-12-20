@@ -59,6 +59,8 @@ Gracias al financiamiento del People's Media Fund, cada integrante de un pequeñ
 
 Consulta los [parques y jardines que ya tienen nuestro Wi-Fi gratis](/es/publicspace/).
 
+Los proyectos de la Beca de Internet Público de PCW podrían abarcar desde videollamadas vinculadas a un lugar y arte de realidad aumentada hasta proyecciones de películas al aire libre, mapeo de proyecciones y juegos interactivos, sensores ambientales de aire, calor, clima, suelo y energía solar, paneles de visualización de datos, cámaras de time-lapse, sistemas de pago para pequeños vendedores, estaciones de transmisión de medios, espacios de trabajo al aire libre de todo tipo y cualquier otra cosa que la comunidad decida que es apropiada para sus espacios públicos de Internet.
+
 <div class="pif-tracks">
 
 **Los proyectos prácticos** son proyectos de información cívica diseñados para el uso cotidiano en los vecindarios, como pantallas de llegada de autobuses o alertas de calidad del aire.
@@ -66,6 +68,8 @@ Consulta los [parques y jardines que ya tienen nuestro Wi-Fi gratis](/es/publics
 **Los proyectos creativos** son instalaciones de medios más grandes, como esculturas de luz al aire libre o narraciones del vecindario con realidad aumentada.
 
 </div>
+
+Alex Wermer-Colan, director ejecutivo, le dijo a *Billy Penn*: “I think there’s a whole range of tactical urbanisms that specifically are only possible if you have public Internet.” El artículo, [Philly residents take a DIY approach to solving quality of life issues](https://billypenn.com/2024/12/10/resident-provided-city-services-wifi-street-signs-displays/) (10 de diciembre de 2024), habla de nuestro Wi-Fi gratuito en Norris Square Park junto a otras soluciones que los propios vecinos crean en la ciudad, como un letrero casero que avisa a los pasajeros cuándo llega el próximo autobús.
 
 ## Consejo Asesor
 

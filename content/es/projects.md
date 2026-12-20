@@ -1,6 +1,8 @@
 ---
-draft: true
 layout: single
+noindex: true
+_build:
+  list: never
 title: "Proyectos en nuestra red"
 description: "Monitores de aire, energía solar, una estación meteorológica, una instalación de realidad aumentada y una asamblea comunitaria sobre el Wi-Fi: proyectos que funcionan en la red pública y gratuita de Philly Community Wireless."
 segments:
@@ -27,7 +29,7 @@ segments:
 
       - image: "/images/projects/colobo-huts.jpg"
         alt: "Una choza pintada con techo cónico en el Villa Africana Colobó Garden, con una estera tejida sobre el mantillo y árboles detrás."
-        text: "**Places of Power en el Villa Africana Colobó Garden.** Una instalación de realidad aumentada que cuenta la historia intergeneracional de la herencia puertorriqueña local, y ofrece una contranarrativa a la historia de gentrificación que se cuenta cada vez más sobre Norris Square. Foto: [Termite TV](https://termite.org/placesofpower/colobo/)."
+        text: "**Places of Power en el [Villa Africana Colobó Garden](https://termite.org/mound/villa-africana-colobo-garden/).** Una instalación de realidad aumentada que cuenta la historia intergeneracional de la herencia puertorriqueña local, y ofrece una contranarrativa a la historia de gentrificación que se cuenta cada vez más sobre Norris Square. Foto: [Termite TV](https://termite.org/placesofpower/colobo/)."
         button:
           button_text: "Places of Power"
           button_href: "https://termite.org/mound/places-of-power/"
