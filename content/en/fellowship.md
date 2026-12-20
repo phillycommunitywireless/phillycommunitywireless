@@ -57,7 +57,7 @@ Philly Community Wireless (PCW) operates a community-controlled, free, public Wi
 
 Through funding from the People's Media Fund, a small cohort of fellows will each be hosted by a neighborhood organization that stewards a public space, and will create and install interactive art, environmental resources, and new forms of community digital storytelling that bring people together in a shared space and give voice to their diverse perspectives through access to the internet.
 
-See the [parks and gardens that already have our free Wi-Fi](/publicspace/) and the [projects on our network](/projects/).
+See the [parks and gardens that already have our free Wi-Fi](/publicspace/).
 
 PCW’s Public Internet Fellowship projects might range from location-based video calls and augmented reality art to outdoor movie screenings, projection mapping and interactive gaming, environmental sensors for air, heat, weather, soil, and solar power, data visualization dashboards, timelapse cameras, small-vendor payment systems, media broadcast stations, outdoor workspaces of all kinds, and whatever else the community decides is appropriate for their public internet spaces.
 
