@@ -3,11 +3,11 @@ date: 2023-09-12
 title: "Monitoreo del aire"
 ---
 
-## Act on Air: el Proyecto de Monitoreo del Aire de Filadelfia (Philly Air Monitor Project)
+## Proyecto de Monitoreo del Aire de Filadelfia (Philly Air Monitor Project)
 
 A lo largo de una colaboración de dos años con la Agencia de Protección Ambiental de EE. UU. (EPA), mediante su Programa de Préstamo de Sensores de la Región 3 (Region 3 Sensor Loan Program), Philly Community Wireless ha estado trabajando para instalar [monitores PurpleAir](https://www2.purpleair.com/) en nuestra red pública. También hemos trabajado, de distintas maneras, con el Clean Air Council y un grupo de universidades, entre ellas Temple University, Bryn Mawr College, Haverford College, la University of Pennsylvania y Princeton University. Desde 2023, hemos instalado más de una docena de monitores de aire en varios puntos de nuestra red en los barrios de Norris Square, Fairhill y Kensington, en el norte de Filadelfia, para ofrecer monitoreo del aire en tiempo real. Esto le da a la comunidad un recurso más y contribuye a la recopilación de datos ambientales sobre una zona de Filadelfia que a menudo se pasa por alto.
 
-PCW está en una buena posición para instalar estos dispositivos en lugares públicos y privados cerca del nivel de la calle, en una red wifi comunitaria con monitoreo de red dedicado para dar seguimiento al estado de los monitores de aire y mantener su calidad. Al instalar monitores por toda la zona, podemos medir la calidad del aire con mucho detalle y comparar la calidad del aire en calles y parques, jardines y techos. Durante los episodios de humo de incendios forestales que afectaron a la ciudad y sus alrededores en 2023, nuestros monitores de aire registraron cambios drásticos en la calidad del aire.
+PCW está en una buena posición para instalar estos dispositivos en lugares públicos y privados cerca del nivel de la calle, en una red wifi comunitaria con monitoreo de red dedicado para dar seguimiento al estado de los monitores de aire y mantener su calidad. Al instalar monitores por toda la zona, podemos medir la calidad del aire con mucho detalle y comparar la calidad del aire en calles y parques, jardines y techos. Durante los episodios de humo de incendios forestales que afectaron a la ciudad y sus alrededores en 2023, los monitores de aire registraron cambios drásticos en la calidad del aire.
 
 ## Medición de la calidad del aire
 
@@ -27,7 +27,7 @@ Los datos de calidad del aire en tiempo real se pueden ver en [el mapa de Purple
 
 ## Colaboración con la EPA y nuestros socios
 
-Agradecemos el apoyo del Programa de Préstamo de Sensores de la Región 3 (Region 3 Sensor Loan Program) de la EPA, así como de organizaciones asociadas como el Clean Air Council, el Programa de Geografía y Estudios Urbanos (Geography and Urban Studies Program) de Temple University, dirigido por la profesora Christina Rosan, la University of Pennsylvania y el Haverford College.
+Agradecemos el apoyo del Programa de Préstamo de Sensores de la Región 3 (Region 3 Sensor Loan Program) de la EPA, así como de organizaciones asociadas como el Clean Air Council, el Programa de Geografía y Estudios Urbanos (Geography and Urban Studies Program) de Temple University, dirigido por la profesora Christina Rosan, Bryn Mawr College, Haverford College, la University of Pennsylvania y Princeton University.
 
 ## Instalaciones de monitores de aire
 
